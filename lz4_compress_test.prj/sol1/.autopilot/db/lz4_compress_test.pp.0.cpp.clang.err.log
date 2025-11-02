@@ -1,0 +1,700 @@
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:31:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:26:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/compress_utils.hpp:42:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=countSetBits_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:31:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:66:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = dict type = RAM_T2P impl = BRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = dict type = RAM_T2P impl = BRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:69:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:75:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:76:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=FACTOR =4_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL FACTOR =4
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:81:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = present_window complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = present_window complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:83:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:88:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:89:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = dict inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = dict inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:93:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:101:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=expression_balance_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS expression_balance off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:105:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=expression_balance_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS expression_balance off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:114:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:126:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:132:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:160:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:167:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=FACTOR = 4_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL FACTOR = 4
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:213:9: warning: 'Resource pragma' is deprecated, use 'bind_op/bind_storage pragma' instead [-Wignored-hls-pragmas]
+#pragma HLS RESOURCE variable = dict core = XPM_MEMORY uram
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:213:60: warning: 'xpm_memory' in '#pragma HLS Resource' is deprecated, use 'Bind_Storage Pragma' instead [-Wignored-hls-pragmas]
+#pragma HLS RESOURCE variable = dict core = XPM_MEMORY uram
+                                                           ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:213:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=resource_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = dict core = XPM_MEMORY uram_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS RESOURCE variable = dict core = XPM_MEMORY uram
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:217:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = present_window complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = present_window complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:219:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = lclBufStream depth = c_fifo_depth_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = lclBufStream depth = c_fifo_depth
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:220:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = lclBufStream type = fifo impl = srl_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = lclBufStream type = fifo impl = srl
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:234:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=FACTOR = 2_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL FACTOR = 2
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:240:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:258:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:266:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:267:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=FACTOR = 4_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL FACTOR = 4
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:277:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:279:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=variable = dict inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = dict inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:289:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:298:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=expression_balance_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS expression_balance off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:302:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=expression_balance_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS expression_balance off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:311:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:323:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:329:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:359:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:365:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzCompress_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:32:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:67:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:72:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:87:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=loop_tripcount_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=min = 1048576 max = 1048576_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS LOOP_TRIPCOUNT min = 1048576 max = 1048576
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:88:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:89:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=variable = lcl_dyn_ltree inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = lcl_dyn_ltree inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:90:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=variable = lcl_dyn_dtree inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = lcl_dyn_dtree inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:121:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:125:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77Divide_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:149:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=variable = lcl_dyn_ltree type = ram_2p impl = LUTRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS bind_storage variable = lcl_dyn_ltree type = ram_2p impl = LUTRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:150:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=variable = lcl_dyn_dtree type = ram_2p impl = LUTRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS bind_storage variable = lcl_dyn_dtree type = ram_2p impl = LUTRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:168:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=loop_tripcount_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=min = 1048576 max = 1048576_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS LOOP_TRIPCOUNT min = 1048576 max = 1048576
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:169:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:170:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=variable = lcl_dyn_ltree inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = lcl_dyn_ltree inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:171:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=variable = lcl_dyn_dtree inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = lcl_dyn_dtree inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:219:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:226:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStream_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:258:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=loop_tripcount_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStatic_XLX_SEP_ PragmaOptions=min = 1048576 max = 1048576_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS LOOP_TRIPCOUNT min = 1048576 max = 1048576
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:259:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz77DivideStatic_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:318:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBestMatchFilter_XLX_SEP_ PragmaOptions=variable = compare_window_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition variable = compare_window
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:322:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBestMatchFilter_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:328:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBestMatchFilter_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:332:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBestMatchFilter_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:356:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBestMatchFilter_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:382:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBestMatchFilter_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:437:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=variable = lclBufStream depth = c_fifo_depth_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = lclBufStream depth = c_fifo_depth
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:438:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=variable = lclBufStream type = fifo impl = srl_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = lclBufStream type = fifo impl = srl
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:462:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:470:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:472:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=variable = local_mem inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = local_mem inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:529:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:573:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:574:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=variable = local_mem inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dependence variable = local_mem inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:618:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzBooster_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_optional.hpp:642:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lzFilter_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:33:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:32:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:53:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=receiveBuffer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:86:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=bufferDownsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:149:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=bufferDownsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:187:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=bufferDownsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:224:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=bufferDownsizerVec_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:229:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=bufferDownsizerVec_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:263:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamDownsizerEos_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:289:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=simpleStreamDownSizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:315:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamDownSizerSize_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:341:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamDownSizerSize_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:386:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamDownsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:422:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamDownsizerP2P_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:452:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamDownSizerP2PComp_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_downsizer.hpp:435:38: warning: unused parameter 'no_blocks' [-Wunused-parameter]
+                            uint32_t no_blocks) {
+                                     ^
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:33:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:79:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=variable = local_buffer dim = 1 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = local_buffer dim = 1 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:80:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=variable = local_buffer type = RAM_2P impl = LUTRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:86:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=variable = read_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:87:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=variable = write_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:88:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=variable = read_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:92:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:111:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:125:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:127:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:136:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:179:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSimple_XLX_SEP_ PragmaOptions=variable = read_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:180:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSimple_XLX_SEP_ PragmaOptions=variable = read_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:181:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSimple_XLX_SEP_ PragmaOptions=variable = input_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = input_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:184:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSimple_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:194:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSimple_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE off
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:222:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSimple_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:254:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamDownSizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:289:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSize_XLX_SEP_ PragmaOptions=variable = outStreamV depth = c_depthOutStreamV_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamV depth = c_depthOutStreamV
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:290:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSize_XLX_SEP_ PragmaOptions=variable = outStreamVSize depth = 3_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamVSize depth = 3
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:291:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSize_XLX_SEP_ PragmaOptions=variable = outStreamV type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = outStreamV type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:293:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSize_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DATAFLOW
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:298:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2multStreamSize_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:346:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2SingleStream_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:381:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2StreamDownSizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:416:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2Stream_XLX_SEP_ PragmaOptions=variable = outStreamV depth = c_depthOutStreamV_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamV depth = c_depthOutStreamV
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:417:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2Stream_XLX_SEP_ PragmaOptions=variable = outStreamVSize depth = 2_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamVSize depth = 2
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:418:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2Stream_XLX_SEP_ PragmaOptions=variable = outStreamV type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = outStreamV type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:420:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2Stream_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DATAFLOW
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:448:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=variable = local_buffer dim = 1 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = local_buffer dim = 1 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:449:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=variable = local_buffer type = RAM_2P impl = LUTRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:455:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=variable = read_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:456:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=variable = write_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:457:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=variable = read_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:461:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:486:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:500:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:502:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:511:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sNbRoundOff_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:545:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:579:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:612:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:651:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2sSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/mm2s.hpp:698:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mm2Stream_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:34:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:31:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:52:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=sendBuffer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:86:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=bufferUpsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:129:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=simpleUpsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:179:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=simpleStreamUpsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:231:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=simpleStreamUpsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:244:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=simpleStreamUpsizer_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:245:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=loop_tripcount_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=simpleStreamUpsizer_XLX_SEP_ PragmaOptions=min = 0 max = c_inBytes_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS LOOP_TRIPCOUNT min = 0 max = c_inBytes
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:286:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamUpsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:327:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=upsizerEos_XLX_SEP_ PragmaOptions=variable = outBuffer_int dim = 1 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition variable = outBuffer_int dim = 1 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:334:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=upsizerEos_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:336:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=upsizerEos_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS unroll
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:382:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=upsizer_sizestream_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/stream_upsizer.hpp:428:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=streamUpsizerP2P_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:34:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:89:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmAxi_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:129:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=stream2MM_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:171:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2mmSize_XLX_SEP_ PragmaOptions=variable = write_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:172:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2mmSize_XLX_SEP_ PragmaOptions=variable = base_addr dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = base_addr dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:176:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2mmSize_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:194:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2mmSize_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:203:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2mmSize_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:239:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=stream2mmUpsizer_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:290:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2MM_XLX_SEP_ PragmaOptions=variable = outStreamV depth = c_depthOutStreamV_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamV depth = c_depthOutStreamV
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:291:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2MM_XLX_SEP_ PragmaOptions=variable = outStreamVSize depth = 2_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamVSize depth = 2
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:292:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2MM_XLX_SEP_ PragmaOptions=variable = outStreamV type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = outStreamV type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:294:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2MM_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DATAFLOW
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:297:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=multStream2MM_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:337:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = input_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = input_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:338:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = read_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:339:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = write_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:340:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = write_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:341:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = burst_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = burst_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:345:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = local_buffer dim = 1 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = local_buffer dim = 1 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:346:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = local_buffer type = RAM_2P impl = LUTRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:350:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:362:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:364:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:394:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:403:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:442:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = input_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = input_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:443:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = read_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = read_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:444:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = write_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:445:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = write_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = write_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:446:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = burst_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = burst_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:450:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = local_buffer dim = 1 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = local_buffer dim = 1 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:451:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=variable = local_buffer type = RAM_2P impl = LUTRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:455:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:467:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:469:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:500:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:509:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmNb_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:531:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmSizeWrite_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:537:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmSizeWrite_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:574:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmEosSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:585:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmEosSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:616:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmEosStreamSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:649:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmWithSize_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:685:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmEosSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:722:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmEosSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:751:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:775:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mmStreamSimple_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/s2mm.hpp:794:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=s2mm_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+In file included from lz4_compress_test.cpp:27:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:60:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressPart1_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:130:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressPart2_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE II = 1
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:131:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressPart2_XLX_SEP_ PragmaOptions=variable=match_offset inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DEPENDENCE variable=match_offset inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:132:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressPart2_XLX_SEP_ PragmaOptions=variable=lit_length inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DEPENDENCE variable=lit_length inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:133:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dependence_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressPart2_XLX_SEP_ PragmaOptions=variable=match_length inter false_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DEPENDENCE variable=match_length inter false
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:294:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4Compress_XLX_SEP_ PragmaOptions=variable = lit_outStream depth = MAX_LIT_COUNT_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = lit_outStream depth = MAX_LIT_COUNT
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:295:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4Compress_XLX_SEP_ PragmaOptions=variable = lenOffset_Stream depth = c_gmemBurstSize_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = lenOffset_Stream depth = c_gmemBurstSize
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:297:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4Compress_XLX_SEP_ PragmaOptions=variable = lenOffset_Stream type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = lenOffset_Stream type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:299:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4Compress_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dataflow
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:328:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=variable = compressdStream depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = compressdStream depth = 16
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:329:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=variable = bestMatchStream depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = bestMatchStream depth = 16
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:330:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=variable = boosterStream depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = boosterStream depth = 16
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:333:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=variable = compressdStream type = FIFO impl = URAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = compressdStream type = FIFO impl = URAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:334:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=variable = boosterStream type = FIFO impl = URAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = boosterStream type = FIFO impl = URAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:335:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=variable = bestMatchStream type = FIFO impl = BRAM_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = bestMatchStream type = FIFO impl = BRAM
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:337:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4Core_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dataflow
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:366:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=variable = outStreamEos depth = 2_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStreamEos depth = 2
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:367:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=variable = inStream depth = c_gmemBurstSize_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = inStream depth = c_gmemBurstSize
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:368:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=variable = outStream depth = c_gmemBurstSize_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = outStream depth = c_gmemBurstSize
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:370:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=variable = outStreamEos type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = outStreamEos type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:371:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=variable = inStream type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = inStream type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:372:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=variable = outStream type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = outStream type = FIFO impl = SRL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:376:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dataflow
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:381:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hlsLz4_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS UNROLL
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:416:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressMM_XLX_SEP_ PragmaOptions=variable = input_block_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = input_block_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:417:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressMM_XLX_SEP_ PragmaOptions=variable = input_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = input_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:418:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressMM_XLX_SEP_ PragmaOptions=variable = output_idx dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = output_idx dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:419:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressMM_XLX_SEP_ PragmaOptions=variable = output_block_size dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = output_block_size dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:420:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressMM_XLX_SEP_ PragmaOptions=variable = max_lit_limit dim = 0 complete_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS ARRAY_PARTITION variable = max_lit_limit dim = 0 complete
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/run_hls.tcl:54:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=top_XLX_SEP_ PragmaContext=directive_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=name=lz4CompressEngineRun_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLSDIRECTIVE TOP name=lz4CompressEngineRun
+        ^
+lz4_compress_test.cpp:58:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=variable = compressdStream depth = 8_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = compressdStream depth = 8
+        ^
+lz4_compress_test.cpp:59:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=variable = bestMatchStream depth = 8_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = bestMatchStream depth = 8
+        ^
+lz4_compress_test.cpp:60:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=variable = boosterStream depth = 8_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = boosterStream depth = 8
+        ^
+lz4_compress_test.cpp:62:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=variable = compressdStream type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = compressdStream type = FIFO impl = SRL
+        ^
+lz4_compress_test.cpp:63:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=bind_storage_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=variable = boosterStream type = FIFO impl = SRL_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS BIND_STORAGE variable = boosterStream type = FIFO impl = SRL
+        ^
+lz4_compress_test.cpp:65:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lz4CompressEngineRun_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS dataflow
+        ^
+lz4_compress_test.cpp:74:14: warning: unused parameter 'argc' [-Wunused-parameter]
+int main(int argc, char* argv[]) {
+             ^
+227 warnings generated.

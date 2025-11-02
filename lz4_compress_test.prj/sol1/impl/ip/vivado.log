@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sun Nov  2 03:15:14 2025
+# Process ID         : 38448
+# Current directory  : D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip
+# Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file           : D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/vivado.log
+# Journal file       : D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip\vivado.jou
+# Running On         : LAPTOP-DCI5OJ1B
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16890 MB
+# Swap memory        : 24702 MB
+# Total Virtual      : 41593 MB
+# Available Virtual  : 4244 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sol1_data.json outdir=D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip srcdir=D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1 sort_interfaces_ports=false
+INFO: Copied 1 ipmisc file(s) to D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/misc
+INFO: Copied 33 verilog file(s) to D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/hdl/verilog
+INFO: Copied 28 vhdl file(s) to D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/hdl/vhdl
+INFO: Import ports from HDL: D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/hdl/vhdl/lz4CompressEngineRun.vhd (lz4CompressEngineRun)
+INFO: Add ap_fifo interface inStream
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/xilinx/Vivado/2024.2/data/ip'.
+INFO: Add ap_fifo interface lz4Out
+INFO: Add ap_fifo interface lz4Out_eos
+INFO: Add ap_fifo interface lz4OutSize
+INFO: Add data interface max_lit_limit
+INFO: Add data interface input_size
+INFO: Add data interface core_idx
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst
+INFO: Add ap_ctrl interface ap_ctrl
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/component.xml
+INFO: Created IP archive D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/ip/xilinx_com_hls_lz4CompressEngineRun_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Sun Nov  2 03:15:18 2025...

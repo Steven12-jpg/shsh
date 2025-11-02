@@ -1,0 +1,532 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Sun Nov  2 03:18:20 2025
+| Host         : LAPTOP-DCI5OJ1B running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 10 -file ./report/lz4CompressEngineRun_timing_paths_routed.rpt
+| Design       : bd_0_wrapper
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             4.730ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_2/CLKARDCLK
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        10.215ns  (logic 4.609ns (45.120%)  route 5.606ns (54.880%))
+  Logic Levels:           9  (CARRY4=4 LUT3=1 LUT4=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ap_clk
+    RAMB36_X5Y4          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_2/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB36_X5Y4          RAMB36E1 (Prop_ramb36e1_CLKARDCLK_DOPADOP[0])
+                                                      2.454     3.427 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_2/DOPADOP[0]
+                         net (fo=3, routed)           2.541     5.968    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/q1[52]
+    SLICE_X74Y23         LUT3 (Prop_lut3_I0_O)        0.152     6.120 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/sub_ln139_reg_2695[7]_i_11/O
+                         net (fo=4, routed)           0.635     6.755    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/compareIdx_4_reg_2798_reg[23]_0[25]
+    SLICE_X71Y25         LUT6 (Prop_lut6_I0_O)        0.326     7.081 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695[7]_i_8/O
+                         net (fo=1, routed)           0.000     7.081    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695[7]_i_8_n_12
+    SLICE_X71Y25         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     7.631 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[7]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     7.631    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[7]_i_1_n_12
+    SLICE_X71Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     7.745 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[11]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     7.745    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[11]_i_1_n_12
+    SLICE_X71Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     7.859 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[15]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     7.859    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[15]_i_1_n_12
+    SLICE_X71Y28         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.348     8.207 f  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_reg_2695_reg[19]_i_1/O[1]
+                         net (fo=2, routed)           0.994     9.201    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sel0[1]
+    SLICE_X73Y28         LUT6 (Prop_lut6_I5_O)        0.303     9.504 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700[0]_i_6/O
+                         net (fo=1, routed)           0.877    10.381    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700[0]_i_6_n_12
+    SLICE_X70Y32         LUT6 (Prop_lut6_I5_O)        0.124    10.505 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700[0]_i_3/O
+                         net (fo=1, routed)           0.559    11.064    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700[0]_i_3_n_12
+    SLICE_X67Y31         LUT4 (Prop_lut4_I1_O)        0.124    11.188 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700[0]_i_1/O
+                         net (fo=1, routed)           0.000    11.188    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700[0]_i_1_n_12
+    SLICE_X67Y31         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/ap_clk
+    SLICE_X67Y31         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700_reg[0]/C
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    SLICE_X67Y31         FDRE (Setup_fdre_C_D)        0.029    15.918    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/icmp_ln139_1_reg_2700_reg[0]
+  -------------------------------------------------------------------
+                         required time                         15.918    
+                         arrival time                         -11.188    
+  -------------------------------------------------------------------
+                         slack                                  4.730    
+
+Slack (MET) :             5.029ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7/ADDRBWRADDR[5]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        9.114ns  (logic 0.671ns (7.363%)  route 8.443ns (92.637%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_clk
+    SLICE_X36Y30         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y30         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/Q
+                         net (fo=141, routed)         2.207     3.698    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg
+    SLICE_X32Y25         LUT5 (Prop_lut5_I2_O)        0.153     3.851 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ram_reg_2_i_22/O
+                         net (fo=15, routed)          6.235    10.087    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_18_2[1]
+    RAMB36_X4Y8          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7/ADDRBWRADDR[5]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ap_clk
+    RAMB36_X4Y8          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X4Y8          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[5])
+                                                     -0.773    15.116    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7
+  -------------------------------------------------------------------
+                         required time                         15.116    
+                         arrival time                         -10.087    
+  -------------------------------------------------------------------
+                         slack                                  5.029    
+
+Slack (MET) :             5.053ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/DIBDI[4]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        9.622ns  (logic 0.718ns (7.462%)  route 8.904ns (92.538%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_clk
+    SLICE_X37Y25         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y25         FDRE (Prop_fdre_C_Q)         0.419     1.392 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/Q
+                         net (fo=114, routed)         7.078     8.470    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_19_0
+    SLICE_X90Y11         LUT4 (Prop_lut4_I3_O)        0.299     8.769 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14_i_12/O
+                         net (fo=2, routed)           1.825    10.595    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/d0[184]
+    RAMB36_X3Y1          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/DIBDI[4]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ap_clk
+    RAMB36_X3Y1          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X3Y1          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_DIBDI[4])
+                                                     -0.241    15.648    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14
+  -------------------------------------------------------------------
+                         required time                         15.648    
+                         arrival time                         -10.595    
+  -------------------------------------------------------------------
+                         slack                                  5.053    
+
+Slack (MET) :             5.188ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7/ADDRBWRADDR[13]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        8.959ns  (logic 0.671ns (7.490%)  route 8.288ns (92.510%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_clk
+    SLICE_X36Y30         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y30         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/Q
+                         net (fo=141, routed)         2.224     3.715    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg
+    SLICE_X28Y25         LUT5 (Prop_lut5_I2_O)        0.153     3.868 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ram_reg_2_i_14/O
+                         net (fo=15, routed)          6.063     9.932    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_18_2[9]
+    RAMB36_X4Y8          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7/ADDRBWRADDR[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ap_clk
+    RAMB36_X4Y8          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X4Y8          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[13])
+                                                     -0.769    15.120    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_7
+  -------------------------------------------------------------------
+                         required time                         15.120    
+                         arrival time                          -9.932    
+  -------------------------------------------------------------------
+                         slack                                  5.188    
+
+Slack (MET) :             5.212ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_2/ADDRBWRADDR[5]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        8.931ns  (logic 0.671ns (7.513%)  route 8.260ns (92.487%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_clk
+    SLICE_X36Y30         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y30         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg_reg/Q
+                         net (fo=141, routed)         2.207     3.698    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg
+    SLICE_X32Y25         LUT5 (Prop_lut5_I2_O)        0.153     3.851 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ram_reg_2_i_22/O
+                         net (fo=15, routed)          6.053     9.904    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_18_2[1]
+    RAMB36_X5Y3          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_2/ADDRBWRADDR[5]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ap_clk
+    RAMB36_X5Y3          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_2/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X5Y3          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[5])
+                                                     -0.773    15.116    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_2
+  -------------------------------------------------------------------
+                         required time                         15.116    
+                         arrival time                          -9.904    
+  -------------------------------------------------------------------
+                         slack                                  5.212    
+
+Slack (MET) :             5.222ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_7/ENBWREN
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        9.047ns  (logic 1.146ns (12.667%)  route 7.901ns (87.333%))
+  Logic Levels:           3  (LUT2=1 LUT3=1 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_clk
+    SLICE_X36Y28         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y28         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg/Q
+                         net (fo=112, routed)         1.951     3.442    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg_0
+    SLICE_X35Y22         LUT3 (Prop_lut3_I2_O)        0.152     3.594 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/i_fu_52[12]_i_1/O
+                         net (fo=14, routed)          0.855     4.448    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/i_fu_52
+    SLICE_X35Y28         LUT6 (Prop_lut6_I3_O)        0.326     4.774 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/ram_reg_0_i_1/O
+                         net (fo=24, routed)          4.400     9.174    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/dict_1_we0
+    SLICE_X90Y32         LUT2 (Prop_lut2_I0_O)        0.150     9.324 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_7_ENBWREN_cooolgate_en_gate_93/O
+                         net (fo=1, routed)           0.696    10.020    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_7_ENBWREN_cooolgate_en_sig_47
+    RAMB36_X4Y7          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_7/ENBWREN
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ap_clk
+    RAMB36_X4Y7          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_7/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X4Y7          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ENBWREN)
+                                                     -0.647    15.242    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_7
+  -------------------------------------------------------------------
+                         required time                         15.242    
+                         arrival time                         -10.020    
+  -------------------------------------------------------------------
+                         slack                                  5.222    
+
+Slack (MET) :             5.224ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/DIBDI[6]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        9.451ns  (logic 0.718ns (7.597%)  route 8.733ns (92.403%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_clk
+    SLICE_X37Y25         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y25         FDRE (Prop_fdre_C_Q)         0.419     1.392 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/Q
+                         net (fo=114, routed)         7.086     8.478    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_19_0
+    SLICE_X90Y11         LUT4 (Prop_lut4_I3_O)        0.299     8.777 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14_i_10/O
+                         net (fo=2, routed)           1.647    10.424    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/d0[186]
+    RAMB36_X3Y1          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/DIBDI[6]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ap_clk
+    RAMB36_X3Y1          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X3Y1          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_DIBDI[6])
+                                                     -0.241    15.648    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14
+  -------------------------------------------------------------------
+                         required time                         15.648    
+                         arrival time                         -10.424    
+  -------------------------------------------------------------------
+                         slack                                  5.224    
+
+Slack (MET) :             5.286ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_6/ENBWREN
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        8.983ns  (logic 1.146ns (12.757%)  route 7.837ns (87.243%))
+  Logic Levels:           3  (LUT2=1 LUT3=1 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_clk
+    SLICE_X36Y28         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y28         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg/Q
+                         net (fo=112, routed)         1.951     3.442    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/ap_loop_init_int_reg_0
+    SLICE_X35Y22         LUT3 (Prop_lut3_I2_O)        0.152     3.594 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U/i_fu_52[12]_i_1/O
+                         net (fo=14, routed)          0.855     4.448    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/i_fu_52
+    SLICE_X35Y28         LUT6 (Prop_lut6_I3_O)        0.326     4.774 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/ram_reg_0_i_1/O
+                         net (fo=24, routed)          4.155     8.930    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/dict_1_we0
+    SLICE_X90Y17         LUT2 (Prop_lut2_I0_O)        0.150     9.080 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_6_ENBWREN_cooolgate_en_gate_25/O
+                         net (fo=1, routed)           0.877     9.956    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_6_ENBWREN_cooolgate_en_sig_13
+    RAMB36_X4Y4          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_6/ENBWREN
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ap_clk
+    RAMB36_X4Y4          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_6/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X4Y4          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ENBWREN)
+                                                     -0.647    15.242    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U/ram_reg_6
+  -------------------------------------------------------------------
+                         required time                         15.242    
+                         arrival time                          -9.956    
+  -------------------------------------------------------------------
+                         slack                                  5.286    
+
+Slack (MET) :             5.291ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/DIBDI[7]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        9.384ns  (logic 0.718ns (7.651%)  route 8.666ns (92.349%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_clk
+    SLICE_X37Y25         FDRE                                         r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y25         FDRE (Prop_fdre_C_Q)         0.419     1.392 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/ap_CS_fsm_reg[4]_rep__1/Q
+                         net (fo=114, routed)         7.091     8.483    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_19_0
+    SLICE_X91Y11         LUT4 (Prop_lut4_I3_O)        0.299     8.782 r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14_i_9/O
+                         net (fo=2, routed)           1.575    10.357    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/d0[187]
+    RAMB36_X3Y1          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/DIBDI[7]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ap_clk
+    RAMB36_X3Y1          RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X3Y1          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_DIBDI[7])
+                                                     -0.241    15.648    bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U/ram_reg_14
+  -------------------------------------------------------------------
+                         required time                         15.648    
+                         arrival time                         -10.357    
+  -------------------------------------------------------------------
+                         slack                                  5.291    
+
+Slack (MET) :             5.295ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_3/CLKBWRCLK
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Destination:            bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_1/ADDRBWRADDR[5]
+                            (rising edge-triggered cell RAMB36E1 clocked by ap_clk  {rise@0.000ns fall@7.500ns period=15.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            15.000ns  (ap_clk rise@15.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        9.055ns  (logic 3.180ns (35.121%)  route 5.875ns (64.879%))
+  Logic Levels:           4  (LUT3=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 15.924 - 15.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.973     0.973    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ap_clk
+    RAMB36_X3Y11         RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_3/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB36_X3Y11         RAMB36E1 (Prop_ramb36e1_CLKBWRCLK_DOBDO[1])
+                                                      2.454     3.427 r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_3/DOBDO[1]
+                         net (fo=2, routed)           1.702     5.129    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/q1[7]
+    SLICE_X46Y47         LUT3 (Prop_lut3_I0_O)        0.150     5.279 r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/and_ln590_1_reg_672[0]_i_8/O
+                         net (fo=2, routed)           0.467     5.745    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/and_ln590_1_reg_672[0]_i_8_n_12
+    SLICE_X46Y47         LUT6 (Prop_lut6_I4_O)        0.328     6.073 r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/outValue_04_fu_90[31]_i_3/O
+                         net (fo=3, routed)           0.815     6.889    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/outValue_04_fu_90[31]_i_3_n_12
+    SLICE_X46Y45         LUT6 (Prop_lut6_I4_O)        0.124     7.013 r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_0_i_20__0/O
+                         net (fo=14, routed)          0.958     7.971    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_0_i_20__0_n_12
+    SLICE_X51Y43         LUT6 (Prop_lut6_I4_O)        0.124     8.095 r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_0_i_12__0/O
+                         net (fo=4, routed)           1.932    10.028    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_0_i_12__0_n_12
+    RAMB36_X3Y13         RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_1/ADDRBWRADDR[5]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    15.000    15.000 r  
+                                                      0.000    15.000 r  ap_clk (IN)
+                         net (fo=2554, unset)         0.924    15.924    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ap_clk
+    RAMB36_X3Y13         RAMB36E1                                     r  bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_1/CLKBWRCLK
+                         clock pessimism              0.000    15.924    
+                         clock uncertainty           -0.035    15.889    
+    RAMB36_X3Y13         RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[5])
+                                                     -0.566    15.323    bd_0_i/hls_inst/inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U/ram_reg_1
+  -------------------------------------------------------------------
+                         required time                         15.323    
+                         arrival time                         -10.028    
+  -------------------------------------------------------------------
+                         slack                                  5.295    
+
+
+
+

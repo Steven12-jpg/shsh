@@ -1,0 +1,486 @@
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:2387:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:2387:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:2401:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:2401:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:2415:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:2415:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:4049:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:4049:7: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33807:5: warning: Added loop label VITIS_LOOP_41_1:   [xilinx-label-all-loops]
+    for (uint8_t i = 0; i < DWIDTH; ++i) {
+    ^~~
+    VITIS_LOOP_41_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33807:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33910:49: error: Invalid Directive: for current device, RAM_T2P + BRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = dict type = RAM_T2P impl = BRAM
+                                                ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33912:5: warning: Added loop label VITIS_LOOP_68_1:   [xilinx-label-all-loops]
+    for (int i = 0; i < MATCH_LEVEL; i++) {
+    ^~~
+    VITIS_LOOP_68_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33912:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33926:2: warning: Added loop label VITIS_LOOP_82_2:   [xilinx-label-all-loops]
+ for (uint8_t i = 1; i < MATCH_LEN; i++) {
+ ^~~
+ VITIS_LOOP_82_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33926:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33936:9: warning: Added loop label VITIS_LOOP_92_3:   [xilinx-label-all-loops]
+        for (int m = 0; m < MATCH_LEN - 1; m++) {
+        ^~~
+        VITIS_LOOP_92_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33936:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33957:9: warning: Added loop label VITIS_LOOP_113_4:   [xilinx-label-all-loops]
+        for (int m = 0; m < MATCH_LEN; m++) {
+        ^~~
+        VITIS_LOOP_113_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33957:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33969:9: warning: Added loop label VITIS_LOOP_125_5:   [xilinx-label-all-loops]
+        for (int l = 0; l < MATCH_LEVEL; l++) {
+        ^~~
+        VITIS_LOOP_125_5: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33969:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33975:13: warning: Added loop label VITIS_LOOP_131_6:   [xilinx-label-all-loops]
+            for (int m = 0; m < MATCH_LEN; m++) {
+            ^~~
+            VITIS_LOOP_131_6: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:33975:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34044:9: error: Resource with core_name: xpm_memory_uram pragma is ignored, because this core doesn't exist at all  [clang-diagnostic-error]
+#pragma HLS RESOURCE variable = dict core = XPM_MEMORY uram
+        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34051:57: error: Invalid Directive: for current device, fifo + srl is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = lclBufStream type = fifo impl = srl
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34058:5: warning: Added loop label VITIS_LOOP_227_1:   [xilinx-label-all-loops]
+    while (true) {
+    ^~~~~
+    VITIS_LOOP_227_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34058:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34064:13: warning: Added loop label VITIS_LOOP_233_2:   [xilinx-label-all-loops]
+            for (int i = 0; i < MATCH_LEVEL; i++) {
+            ^~~
+            VITIS_LOOP_233_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34064:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34119:13: warning: Added loop label VITIS_LOOP_288_3:   [xilinx-label-all-loops]
+            for (uint8_t m = 0; m < MATCH_LEN - 1; m++) {
+            ^~~
+            VITIS_LOOP_288_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34119:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34141:13: warning: Added loop label VITIS_LOOP_310_4:   [xilinx-label-all-loops]
+            for (int m = 0; m < MATCH_LEN; m++) {
+            ^~~
+            VITIS_LOOP_310_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34141:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34153:13: warning: Added loop label VITIS_LOOP_322_5:   [xilinx-label-all-loops]
+            for (int l = 0; l < MATCH_LEVEL; l++) {
+            ^~~
+            VITIS_LOOP_322_5: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34153:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34159:17: warning: Added loop label VITIS_LOOP_328_6:   [xilinx-label-all-loops]
+                for (uint8_t m = 0; m < MATCH_LEN; m++) {
+                ^~~
+                VITIS_LOOP_328_6: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34159:17: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34381:5: warning: Added loop label VITIS_LOOP_120_1:   [xilinx-label-all-loops]
+    for (uint32_t i = 0; i < c_ltree_size; i++) {
+    ^~~
+    VITIS_LOOP_120_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34381:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34385:5: warning: Added loop label VITIS_LOOP_124_2:   [xilinx-label-all-loops]
+    for (uint32_t i = 0; i < c_dtree_size; i++) {
+    ^~~
+    VITIS_LOOP_124_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34385:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34410:58: error: Invalid Directive: for current device, ram_2p + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS bind_storage variable = lcl_dyn_ltree type = ram_2p impl = LUTRAM
+                                                         ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34411:58: error: Invalid Directive: for current device, ram_2p + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS bind_storage variable = lcl_dyn_dtree type = ram_2p impl = LUTRAM
+                                                         ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34418:5: warning: Added loop label VITIS_LOOP_157_1:   [xilinx-label-all-loops]
+    while (!last_block) {
+    ^~~~~
+    VITIS_LOOP_157_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34418:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34507:5: warning: Added loop label VITIS_LOOP_246_1:   [xilinx-label-all-loops]
+    while (!last_block) {
+    ^~~~~
+    VITIS_LOOP_246_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34507:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34571:2: warning: Added loop label VITIS_LOOP_321_1:   [xilinx-label-all-loops]
+ for (uint32_t i = 0; i < c_max_match_length; i++) {
+ ^~~
+ VITIS_LOOP_321_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34571:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34581:9: warning: Added loop label VITIS_LOOP_331_2:   [xilinx-label-all-loops]
+        for (uint32_t j = 0; j < c_max_match_length - 1; j++) {
+        ^~~
+        VITIS_LOOP_331_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34581:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34590:9: warning: Added loop label VITIS_LOOP_340_3:   [xilinx-label-all-loops]
+        for (uint32_t j = 0; j < c_max_match_length; j++) {
+        ^~~
+        VITIS_LOOP_340_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34590:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34619:5: warning: Added loop label VITIS_LOOP_369_1:   [xilinx-label-all-loops]
+    while (true) {
+    ^~~~~
+    VITIS_LOOP_369_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34619:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34667:5: warning: Added loop label VITIS_LOOP_434_1:   [xilinx-label-all-loops]
+    while (true) {
+    ^~~~~
+    VITIS_LOOP_434_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34667:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34671:57: error: Invalid Directive: for current device, fifo + srl is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = lclBufStream type = fifo impl = srl
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34960:5: warning: Added loop label VITIS_LOOP_115_1:   [xilinx-label-all-loops]
+    while (!eosFlag) {
+    ^~~~~
+    VITIS_LOOP_115_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:34960:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35073:13: warning: Added loop label VITIS_LOOP_228_1:   [xilinx-label-all-loops]
+            for (uint8_t i = 0; i < c_outWord; ++i) {
+            ^~~
+            VITIS_LOOP_228_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35073:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35264:5: warning: Added loop label VITIS_LOOP_443_1:   [xilinx-label-all-loops]
+    for (int size = inStreamSize.read(); size != 0; size = inStreamSize.read()) {
+    ^~~
+    VITIS_LOOP_443_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35264:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35310:57: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35321:5: warning: Added loop label VITIS_LOOP_91_1:   [xilinx-label-all-loops]
+    for (uint32_t bIdx = 0; bIdx < NUM_BLOCKS; bIdx++) {
+    ^~~
+    VITIS_LOOP_91_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35321:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35330:5: warning: Added loop label VITIS_LOOP_100_2:   [xilinx-label-all-loops]
+    while (pending) {
+    ^~~~~
+    VITIS_LOOP_100_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35330:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35332:9: warning: Added loop label VITIS_LOOP_102_3:   [xilinx-label-all-loops]
+        for (uint32_t bIdx = 0; bIdx < NUM_BLOCKS; bIdx++) {
+        ^~~
+        VITIS_LOOP_102_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35332:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35356:2: warning: Added loop label VITIS_LOOP_126_4:   [xilinx-label-all-loops]
+ for (uint8_t pb = 0; pb < NUM_BLOCKS; pb++) {
+ ^~~
+ VITIS_LOOP_126_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35356:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35365:13: warning: Added loop label VITIS_LOOP_135_5:   [xilinx-label-all-loops]
+            for (uint32_t bIdx = 0; bIdx < NUM_BLOCKS; bIdx++) {
+            ^~~
+            VITIS_LOOP_135_5: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35365:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35399:2: warning: Added loop label VITIS_LOOP_183_1:   [xilinx-label-all-loops]
+ for (uint8_t vid = 0; vid < NUM_BLOCKS; vid++) {
+ ^~~
+ VITIS_LOOP_183_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35399:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35407:5: warning: Added loop label VITIS_LOOP_191_2:   [xilinx-label-all-loops]
+    while (is_pending) {
+    ^~~~~
+    VITIS_LOOP_191_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35407:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35480:55: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = outStreamV type = FIFO impl = SRL
+                                                      ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35570:55: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = outStreamV type = FIFO impl = SRL
+                                                      ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35587:57: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35598:5: warning: Added loop label VITIS_LOOP_460_1:   [xilinx-label-all-loops]
+    for (uint32_t bIdx = 0; bIdx < NUM_BLOCKS; bIdx++) {
+    ^~~
+    VITIS_LOOP_460_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35598:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35607:5: warning: Added loop label VITIS_LOOP_469_2:   [xilinx-label-all-loops]
+    while (pending) {
+    ^~~~~
+    VITIS_LOOP_469_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35607:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35609:9: warning: Added loop label VITIS_LOOP_471_3:   [xilinx-label-all-loops]
+        for (uint32_t bIdx = 0; bIdx < NUM_BLOCKS; bIdx++) {
+        ^~~
+        VITIS_LOOP_471_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35609:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35639:2: warning: Added loop label VITIS_LOOP_501_4:   [xilinx-label-all-loops]
+ for (uint8_t pb = 0; pb < NUM_BLOCKS; pb++) {
+ ^~~
+ VITIS_LOOP_501_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35639:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35648:13: warning: Added loop label VITIS_LOOP_510_5:   [xilinx-label-all-loops]
+            for (uint32_t bIdx = 0; bIdx < NUM_BLOCKS; bIdx++) {
+            ^~~
+            VITIS_LOOP_510_5: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35648:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35691:5: warning: Added loop label VITIS_LOOP_573_1:   [xilinx-label-all-loops]
+    for (auto z = 0; z < numItr; z++) {
+    ^~~
+    VITIS_LOOP_573_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35691:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35696:13: warning: Added loop label VITIS_LOOP_578_2:   [xilinx-label-all-loops]
+            for (uint32_t j = 0; j < BURST_SIZE; j++) {
+            ^~~
+            VITIS_LOOP_578_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35696:13: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35719:9: warning: Added loop label VITIS_LOOP_611_1:   [xilinx-label-all-loops]
+        for (uint32_t j = 0; j < BURST_SIZE; j++) {
+        ^~~
+        VITIS_LOOP_611_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35719:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35783:9: warning: Added loop label VITIS_LOOP_697_1:   [xilinx-label-all-loops]
+        for (uint16_t j = 0; j < BURST_SIZE; j++) {
+        ^~~
+        VITIS_LOOP_697_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35783:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35895:5: warning: Added loop label VITIS_LOOP_119_1:   [xilinx-label-all-loops]
+    while (1) {
+    ^~~~~
+    VITIS_LOOP_119_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35895:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35945:5: warning: Added loop label VITIS_LOOP_169_1:   [xilinx-label-all-loops]
+    while (1) {
+    ^~~~~
+    VITIS_LOOP_169_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:35945:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36048:5: warning: Added loop label VITIS_LOOP_285_1:   [xilinx-label-all-loops]
+    for (uint32_t i = 0; i < withAppendedDataSize; i++) {
+    ^~~
+    VITIS_LOOP_285_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36048:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36085:2: warning: Added loop label VITIS_LOOP_335_1:   [xilinx-label-all-loops]
+ for (int j = 0; j < c_upsizeFactor; j += c_inSize) {
+ ^~~
+ VITIS_LOOP_335_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36085:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36123:5: warning: Added loop label VITIS_LOOP_373_1:   [xilinx-label-all-loops]
+    for (SIZE_DT size = inStreamSize.read(); size != 0; size = inStreamSize.read()) {
+    ^~~
+    VITIS_LOOP_373_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36123:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36170:5: warning: Added loop label VITIS_LOOP_420_1:   [xilinx-label-all-loops]
+    for (int size = inStreamSize.read(); size != 0; size = inStreamSize.read()) {
+    ^~~
+    VITIS_LOOP_420_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36170:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36223:9: warning: Added loop label VITIS_LOOP_88_1:   [xilinx-label-all-loops]
+        for (auto i = 0; i < BURST_SIZE; i++) {
+        ^~~
+        VITIS_LOOP_88_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36223:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36252:9: warning: Added loop label VITIS_LOOP_128_1:   [xilinx-label-all-loops]
+        for (int i = 0; i < BURST_SIZE; i++) {
+        ^~~
+        VITIS_LOOP_128_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36252:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36283:5: warning: Added loop label VITIS_LOOP_175_1:   [xilinx-label-all-loops]
+    for (int vid = 0; vid < NUM_BLOCK; vid++) {
+    ^~~
+    VITIS_LOOP_175_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36283:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36290:5: warning: Added loop label VITIS_LOOP_182_2:   [xilinx-label-all-loops]
+    while (is_pending) {
+    ^~~~~
+    VITIS_LOOP_182_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36290:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36291:9: warning: Added loop label VITIS_LOOP_183_3:   [xilinx-label-all-loops]
+        for (int i = 0; i < NUM_BLOCK; i++) {
+        ^~~
+        VITIS_LOOP_183_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36291:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36310:5: warning: Added loop label VITIS_LOOP_202_4:   [xilinx-label-all-loops]
+    for (uint8_t pb = 0; pb < NUM_BLOCK; pb++) {
+    ^~~
+    VITIS_LOOP_202_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36310:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36369:55: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = outStreamV type = FIFO impl = SRL
+                                                      ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36408:57: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36411:2: warning: Added loop label VITIS_LOOP_349_1:   [xilinx-label-all-loops]
+ for (int i = 0; i < NUM_BLOCKS; i++) {
+ ^~~
+ VITIS_LOOP_349_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36411:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36421:5: warning: Added loop label VITIS_LOOP_359_2:   [xilinx-label-all-loops]
+    while (is_pending != 0) {
+    ^~~~~
+    VITIS_LOOP_359_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36421:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36423:9: warning: Added loop label VITIS_LOOP_361_3:   [xilinx-label-all-loops]
+        for (int i = 0; (is_pending != 0) && (done == 0); i++) {
+        ^~~
+        VITIS_LOOP_361_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36423:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36425:2: warning: Added loop label VITIS_LOOP_363_4:   [xilinx-label-all-loops]
+ for (uint8_t pb = 0; pb < NUM_BLOCKS; pb++) {
+ ^~~
+ VITIS_LOOP_363_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36425:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36447:9: warning: Added loop label VITIS_LOOP_385_5:   [xilinx-label-all-loops]
+        for (int i = 0; i < NUM_BLOCKS; i++) {
+        ^~~
+        VITIS_LOOP_385_5: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36447:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36455:21: warning: Added loop label VITIS_LOOP_393_6:   [xilinx-label-all-loops]
+                    for (int j = 0; j < burst_size_in_words; j++) {
+                    ^~~
+                    VITIS_LOOP_393_6: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36455:21: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36464:9: warning: Added loop label VITIS_LOOP_402_7:   [xilinx-label-all-loops]
+        for (int i = 0; i < NUM_BLOCKS; i++) {
+        ^~~
+        VITIS_LOOP_402_7: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36464:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36498:57: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = local_buffer type = RAM_2P impl = LUTRAM
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36501:2: warning: Added loop label VITIS_LOOP_454_1:   [xilinx-label-all-loops]
+ for (int i = 0; i < NUM_BLOCKS; i++) {
+ ^~~
+ VITIS_LOOP_454_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36501:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36511:5: warning: Added loop label VITIS_LOOP_464_2:   [xilinx-label-all-loops]
+    while (is_pending != 0) {
+    ^~~~~
+    VITIS_LOOP_464_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36511:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36513:9: warning: Added loop label VITIS_LOOP_466_3:   [xilinx-label-all-loops]
+        for (int i = 0; (is_pending != 0) && (done == 0); i++) {
+        ^~~
+        VITIS_LOOP_466_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36513:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36515:2: warning: Added loop label VITIS_LOOP_468_4:   [xilinx-label-all-loops]
+ for (uint8_t pb = 0; pb < NUM_BLOCKS; pb++) {
+ ^~~
+ VITIS_LOOP_468_4: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36515:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36538:9: warning: Added loop label VITIS_LOOP_491_5:   [xilinx-label-all-loops]
+        for (int i = 0; i < NUM_BLOCKS; i++) {
+        ^~~
+        VITIS_LOOP_491_5: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36538:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36546:21: warning: Added loop label VITIS_LOOP_499_6:   [xilinx-label-all-loops]
+                    for (int j = 0; j < burst_size_in_words; j++) {
+                    ^~~
+                    VITIS_LOOP_499_6: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36546:21: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36555:9: warning: Added loop label VITIS_LOOP_508_7:   [xilinx-label-all-loops]
+        for (int i = 0; i < NUM_BLOCKS; i++) {
+        ^~~
+        VITIS_LOOP_508_7: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36555:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36604:5: warning: Added loop label VITIS_LOOP_570_1:   [xilinx-label-all-loops]
+    for (auto z = 0; z < (numItr - 1) * blckNum; z++) {
+    ^~~
+    VITIS_LOOP_570_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36604:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36613:5: warning: Added loop label VITIS_LOOP_579_2:   [xilinx-label-all-loops]
+    for (auto z = 0; z < blckNum; z++) {
+    ^~~
+    VITIS_LOOP_579_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36613:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36638:9: warning: Added loop label VITIS_LOOP_615_1:   [xilinx-label-all-loops]
+        for (int i = 0; i < BURST_SIZE; i++) {
+        ^~~
+        VITIS_LOOP_615_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36638:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36660:9: warning: Added loop label VITIS_LOOP_648_1:   [xilinx-label-all-loops]
+        for (int i = 0; i < BURST_SIZE; i++) {
+        ^~~
+        VITIS_LOOP_648_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36660:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36706:5: warning: Added loop label VITIS_LOOP_716_1:   [xilinx-label-all-loops]
+    for (auto z = 0; z < numItr; z++) {
+    ^~~
+    VITIS_LOOP_716_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36706:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36761:5: warning: Added loop label VITIS_LOOP_791_1:   [xilinx-label-all-loops]
+    for (int size = inStreamSize.read(); size != 0; size = inStreamSize.read()) {
+    ^~~
+    VITIS_LOOP_791_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:36761:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37020:61: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = lenOffset_Stream type = FIFO impl = SRL
+                                                            ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37056:60: error: Invalid Directive: for current device, FIFO + URAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = compressdStream type = FIFO impl = URAM
+                                                           ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37057:58: error: Invalid Directive: for current device, FIFO + URAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = boosterStream type = FIFO impl = URAM
+                                                         ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37058:60: error: Invalid Directive: for current device, FIFO + BRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = bestMatchStream type = FIFO impl = BRAM
+                                                           ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37093:57: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = outStreamEos type = FIFO impl = SRL
+                                                        ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37094:53: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = inStream type = FIFO impl = SRL
+                                                    ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37095:54: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = outStream type = FIFO impl = SRL
+                                                     ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37103:5: warning: Added loop label VITIS_LOOP_380_1:   [xilinx-label-all-loops]
+    for (uint8_t i = 0; i < NUM_BLOCK; i++) {
+    ^~~
+    VITIS_LOOP_380_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37103:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37146:2: warning: Added loop label VITIS_LOOP_423_1:   [xilinx-label-all-loops]
+ for (uint32_t i = 0; i < no_blocks; i += NUM_BLOCK) {
+ ^~~
+ VITIS_LOOP_423_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37146:2: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37152:9: warning: Added loop label VITIS_LOOP_429_2:   [xilinx-label-all-loops]
+        for (uint32_t j = 0; j < NUM_BLOCK; j++) {
+        ^~~
+        VITIS_LOOP_429_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37152:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37180:9: warning: Added loop label VITIS_LOOP_457_3:   [xilinx-label-all-loops]
+        for (uint32_t k = 0; k < nblocks; k++) {
+        ^~~
+        VITIS_LOOP_457_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37180:9: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37227:60: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = compressdStream type = FIFO impl = SRL
+                                                           ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37228:58: error: Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable = boosterStream type = FIFO impl = SRL
+                                                         ^
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37265:5: warning: Added loop label VITIS_LOOP_100_1:   [xilinx-label-all-loops]
+    while (p--) {
+    ^~~~~
+    VITIS_LOOP_100_1: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37265:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37288:5: warning: Added loop label VITIS_LOOP_123_2:   [xilinx-label-all-loops]
+    while (outsize > 0) {
+    ^~~~~
+    VITIS_LOOP_123_2: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37288:5: note: FIX-IT applied suggested code changes
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37289:9: warning: Added loop label VITIS_LOOP_124_3:   [xilinx-label-all-loops]
+        while (!eos_flag) {
+        ^~~~~
+        VITIS_LOOP_124_3: 
+D:\package\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp:37289:9: note: FIX-IT applied suggested code changes

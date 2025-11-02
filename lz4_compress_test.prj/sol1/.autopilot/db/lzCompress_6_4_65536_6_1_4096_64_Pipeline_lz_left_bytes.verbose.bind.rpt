@@ -1,0 +1,687 @@
+
+
+================================================================
+== Vitis HLS Report for 'lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes'
+================================================================
+* Date:           Sun Nov  2 03:12:39 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        lz4_compress_test.prj
+* Solution:       sol1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  15.00 ns|  7.026 ns|     1.50 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       66|       66|  0.990 us|  0.990 us|   65|   65|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                 |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |    Loop Name    |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- lz_left_bytes  |       64|       64|         5|          4|          1|    16|       yes|
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 4, depth = 5
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 5
+* Pipeline : 1
+  Pipeline-0 : II = 4, D = 5, States = { 1 2 3 4 5 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 5.04>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%l = alloca i32 1" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 8 'alloca' 'l' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i32 %compressdStream, i64 666, i64 10, i64 18446744073709551615"   --->   Operation 9 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %inStream, void @empty_0, i32 0, i32 0, void @empty, i32 0, i32 0, void @empty, void @empty, void @empty, i32 0, i32 0, i32 0, i32 0, void @empty, void @empty, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %compressdStream, void @empty_0, i32 0, i32 0, void @empty, i32 0, i32 0, void @empty, void @empty, void @empty, i32 0, i32 0, i32 0, i32 0, void @empty, void @empty, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (1.58ns)   --->   "%store_ln166 = store i7 0, i7 %l" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 12 'store' 'store_ln166' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%br_ln166 = br void %for.inc179" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 13 'br' 'br_ln166' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%l_2 = load i7 %l" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 14 'load' 'l_2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i7.i32, i7 %l_2, i32 6" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 15 'bitselect' 'tmp' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%br_ln166 = br i1 %tmp, void %for.inc179.split, void %cleanup.cont.loopexit.exitStub" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 16 'br' 'br_ln166' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (1.87ns)   --->   "%l_3 = add i7 %l_2, i7 4" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 17 'add' 'l_3' <Predicate = (!tmp)> <Delay = 1.87> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.87> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 18 [1/1] (1.58ns)   --->   "%store_ln166 = store i7 %l_3, i7 %l" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 18 'store' 'store_ln166' <Predicate = (!tmp)> <Delay = 1.58>
+ST_1 : Operation 35 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 35 'ret' 'ret_ln0' <Predicate = (tmp)> <Delay = 1.58>
+
+State 2 <SV = 1> <Delay = 7.02>
+ST_2 : Operation 19 [1/1] ( I:3.47ns O:3.47ns )   --->   "%outValue = read i8 @_ssdm_op_Read.ap_fifo.volatile.i8P0A, i8 %inStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 19 'read' 'outValue' <Predicate = (!tmp)> <Delay = 3.47> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.47> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%zext_ln169 = zext i8 %outValue" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 20 'zext' 'zext_ln169' <Predicate = (!tmp)> <Delay = 0.00>
+ST_2 : Operation 21 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln170 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln169" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:170]   --->   Operation 21 'write' 'write_ln170' <Predicate = (!tmp)> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 3 <SV = 2> <Delay = 7.02>
+ST_3 : Operation 22 [1/1] ( I:3.47ns O:3.47ns )   --->   "%outValue_1 = read i8 @_ssdm_op_Read.ap_fifo.volatile.i8P0A, i8 %inStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 22 'read' 'outValue_1' <Predicate = (!tmp)> <Delay = 3.47> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.47> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%zext_ln169_1 = zext i8 %outValue_1" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 23 'zext' 'zext_ln169_1' <Predicate = (!tmp)> <Delay = 0.00>
+ST_3 : Operation 24 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln170 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln169_1" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:170]   --->   Operation 24 'write' 'write_ln170' <Predicate = (!tmp)> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 4 <SV = 3> <Delay = 7.02>
+ST_4 : Operation 25 [1/1] ( I:3.47ns O:3.47ns )   --->   "%outValue_2 = read i8 @_ssdm_op_Read.ap_fifo.volatile.i8P0A, i8 %inStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 25 'read' 'outValue_2' <Predicate = (!tmp)> <Delay = 3.47> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.47> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_4 : Operation 26 [1/1] (0.00ns)   --->   "%zext_ln169_2 = zext i8 %outValue_2" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 26 'zext' 'zext_ln169_2' <Predicate = (!tmp)> <Delay = 0.00>
+ST_4 : Operation 27 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln170 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln169_2" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:170]   --->   Operation 27 'write' 'write_ln170' <Predicate = (!tmp)> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 5 <SV = 4> <Delay = 7.02>
+ST_5 : Operation 28 [1/1] (0.00ns)   --->   "%specpipeline_ln166 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 28 'specpipeline' 'specpipeline_ln166' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 29 [1/1] (0.00ns)   --->   "%speclooptripcount_ln166 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 16, i64 16" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 29 'speclooptripcount' 'speclooptripcount_ln166' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 30 [1/1] (0.00ns)   --->   "%specloopname_ln166 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 30 'specloopname' 'specloopname_ln166' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 31 [1/1] ( I:3.47ns O:3.47ns )   --->   "%outValue_3 = read i8 @_ssdm_op_Read.ap_fifo.volatile.i8P0A, i8 %inStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 31 'read' 'outValue_3' <Predicate = true> <Delay = 3.47> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.47> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_5 : Operation 32 [1/1] (0.00ns)   --->   "%zext_ln169_3 = zext i8 %outValue_3" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:169]   --->   Operation 32 'zext' 'zext_ln169_3' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 33 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln170 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln169_3" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:170]   --->   Operation 33 'write' 'write_ln170' <Predicate = true> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+ST_5 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln166 = br void %for.inc179" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 34 'br' 'br_ln166' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ inStream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ compressdStream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+l                       (alloca           ) [ 010000]
+specmemcore_ln0         (specmemcore      ) [ 000000]
+specinterface_ln0       (specinterface    ) [ 000000]
+specinterface_ln0       (specinterface    ) [ 000000]
+store_ln166             (store            ) [ 000000]
+br_ln166                (br               ) [ 000000]
+l_2                     (load             ) [ 000000]
+tmp                     (bitselect        ) [ 011110]
+br_ln166                (br               ) [ 000000]
+l_3                     (add              ) [ 000000]
+store_ln166             (store            ) [ 000000]
+outValue                (read             ) [ 000000]
+zext_ln169              (zext             ) [ 000000]
+write_ln170             (write            ) [ 000000]
+outValue_1              (read             ) [ 000000]
+zext_ln169_1            (zext             ) [ 000000]
+write_ln170             (write            ) [ 000000]
+outValue_2              (read             ) [ 000000]
+zext_ln169_2            (zext             ) [ 000000]
+write_ln170             (write            ) [ 000000]
+specpipeline_ln166      (specpipeline     ) [ 000000]
+speclooptripcount_ln166 (speclooptripcount) [ 000000]
+specloopname_ln166      (specloopname     ) [ 000000]
+outValue_3              (read             ) [ 000000]
+zext_ln169_3            (zext             ) [ 000000]
+write_ln170             (write            ) [ 000000]
+br_ln166                (br               ) [ 000000]
+ret_ln0                 (ret              ) [ 000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="inStream">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="inStream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="compressdStream">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="compressdStream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1001" name="const_4">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1001" name="const_6">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecMemCore"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1001" name="const_8">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1001" name="const_10">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1001" name="const_12">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1001" name="const_14">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1001" name="const_16">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_0"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1001" name="const_18">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1001" name="const_20">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_BitSelect.i1.i7.i32"/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_fifo.volatile.i8P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Write.ap_fifo.volatile.i32P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecPipeline"/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecLoopTripCount"/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecLoopName"/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1004" name="l_fu_46">
+<pin_list>
+<pin id="47" dir="0" index="0" bw="1" slack="0"/>
+<pin id="48" dir="1" index="1" bw="7" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="l/1 "/>
+</bind>
+</comp>
+
+<comp id="50" class="1004" name="grp_read_fu_50">
+<pin_list>
+<pin id="51" dir="0" index="0" bw="8" slack="0"/>
+<pin id="52" dir="0" index="1" bw="8" slack="0"/>
+<pin id="53" dir="1" index="2" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="outValue/2 outValue_1/3 outValue_2/4 outValue_3/5 "/>
+</bind>
+</comp>
+
+<comp id="56" class="1004" name="grp_write_fu_56">
+<pin_list>
+<pin id="57" dir="0" index="0" bw="0" slack="0"/>
+<pin id="58" dir="0" index="1" bw="32" slack="0"/>
+<pin id="59" dir="0" index="2" bw="8" slack="0"/>
+<pin id="60" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="write(1151) " fcode="write"/>
+<opset="write_ln170/2 write_ln170/3 write_ln170/4 write_ln170/5 "/>
+</bind>
+</comp>
+
+<comp id="63" class="1004" name="store_ln166_store_fu_63">
+<pin_list>
+<pin id="64" dir="0" index="0" bw="1" slack="0"/>
+<pin id="65" dir="0" index="1" bw="7" slack="0"/>
+<pin id="66" dir="1" index="2" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="store(28) " fcode="store"/>
+<opset="store_ln166/1 "/>
+</bind>
+</comp>
+
+<comp id="68" class="1004" name="l_2_load_fu_68">
+<pin_list>
+<pin id="69" dir="0" index="0" bw="7" slack="0"/>
+<pin id="70" dir="1" index="1" bw="7" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="l_2/1 "/>
+</bind>
+</comp>
+
+<comp id="71" class="1004" name="tmp_fu_71">
+<pin_list>
+<pin id="72" dir="0" index="0" bw="1" slack="0"/>
+<pin id="73" dir="0" index="1" bw="7" slack="0"/>
+<pin id="74" dir="0" index="2" bw="4" slack="0"/>
+<pin id="75" dir="1" index="3" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="bitselect(1000) " fcode="bitselect"/>
+<opset="tmp/1 "/>
+</bind>
+</comp>
+
+<comp id="79" class="1004" name="l_3_fu_79">
+<pin_list>
+<pin id="80" dir="0" index="0" bw="7" slack="0"/>
+<pin id="81" dir="0" index="1" bw="4" slack="0"/>
+<pin id="82" dir="1" index="2" bw="7" slack="0"/>
+</pin_list>
+<bind>
+<opcode="add(8) " fcode="add"/>
+<opset="l_3/1 "/>
+</bind>
+</comp>
+
+<comp id="85" class="1004" name="store_ln166_store_fu_85">
+<pin_list>
+<pin id="86" dir="0" index="0" bw="7" slack="0"/>
+<pin id="87" dir="0" index="1" bw="7" slack="0"/>
+<pin id="88" dir="1" index="2" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="store(28) " fcode="store"/>
+<opset="store_ln166/1 "/>
+</bind>
+</comp>
+
+<comp id="90" class="1004" name="zext_ln169_fu_90">
+<pin_list>
+<pin id="91" dir="0" index="0" bw="8" slack="0"/>
+<pin id="92" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln169/2 "/>
+</bind>
+</comp>
+
+<comp id="95" class="1004" name="zext_ln169_1_fu_95">
+<pin_list>
+<pin id="96" dir="0" index="0" bw="8" slack="0"/>
+<pin id="97" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln169_1/3 "/>
+</bind>
+</comp>
+
+<comp id="100" class="1004" name="zext_ln169_2_fu_100">
+<pin_list>
+<pin id="101" dir="0" index="0" bw="8" slack="0"/>
+<pin id="102" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln169_2/4 "/>
+</bind>
+</comp>
+
+<comp id="105" class="1004" name="zext_ln169_3_fu_105">
+<pin_list>
+<pin id="106" dir="0" index="0" bw="8" slack="0"/>
+<pin id="107" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln169_3/5 "/>
+</bind>
+</comp>
+
+<comp id="110" class="1005" name="l_reg_110">
+<pin_list>
+<pin id="111" dir="0" index="0" bw="7" slack="0"/>
+<pin id="112" dir="1" index="1" bw="7" slack="0"/>
+</pin_list>
+<bind>
+<opset="l "/>
+</bind>
+</comp>
+
+<comp id="117" class="1005" name="tmp_reg_117">
+<pin_list>
+<pin id="118" dir="0" index="0" bw="1" slack="1"/>
+<pin id="119" dir="1" index="1" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<opset="tmp "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="49"><net_src comp="4" pin="0"/><net_sink comp="46" pin=0"/></net>
+
+<net id="54"><net_src comp="32" pin="0"/><net_sink comp="50" pin=0"/></net>
+
+<net id="55"><net_src comp="0" pin="0"/><net_sink comp="50" pin=1"/></net>
+
+<net id="61"><net_src comp="34" pin="0"/><net_sink comp="56" pin=0"/></net>
+
+<net id="62"><net_src comp="2" pin="0"/><net_sink comp="56" pin=1"/></net>
+
+<net id="67"><net_src comp="24" pin="0"/><net_sink comp="63" pin=0"/></net>
+
+<net id="76"><net_src comp="26" pin="0"/><net_sink comp="71" pin=0"/></net>
+
+<net id="77"><net_src comp="68" pin="1"/><net_sink comp="71" pin=1"/></net>
+
+<net id="78"><net_src comp="28" pin="0"/><net_sink comp="71" pin=2"/></net>
+
+<net id="83"><net_src comp="68" pin="1"/><net_sink comp="79" pin=0"/></net>
+
+<net id="84"><net_src comp="30" pin="0"/><net_sink comp="79" pin=1"/></net>
+
+<net id="89"><net_src comp="79" pin="2"/><net_sink comp="85" pin=0"/></net>
+
+<net id="93"><net_src comp="50" pin="2"/><net_sink comp="90" pin=0"/></net>
+
+<net id="94"><net_src comp="90" pin="1"/><net_sink comp="56" pin=2"/></net>
+
+<net id="98"><net_src comp="50" pin="2"/><net_sink comp="95" pin=0"/></net>
+
+<net id="99"><net_src comp="95" pin="1"/><net_sink comp="56" pin=2"/></net>
+
+<net id="103"><net_src comp="50" pin="2"/><net_sink comp="100" pin=0"/></net>
+
+<net id="104"><net_src comp="100" pin="1"/><net_sink comp="56" pin=2"/></net>
+
+<net id="108"><net_src comp="50" pin="2"/><net_sink comp="105" pin=0"/></net>
+
+<net id="109"><net_src comp="105" pin="1"/><net_sink comp="56" pin=2"/></net>
+
+<net id="113"><net_src comp="46" pin="1"/><net_sink comp="110" pin=0"/></net>
+
+<net id="114"><net_src comp="110" pin="1"/><net_sink comp="63" pin=1"/></net>
+
+<net id="115"><net_src comp="110" pin="1"/><net_sink comp="68" pin=0"/></net>
+
+<net id="116"><net_src comp="110" pin="1"/><net_sink comp="85" pin=1"/></net>
+
+<net id="120"><net_src comp="71" pin="3"/><net_sink comp="117" pin=0"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: compressdStream | {2 3 4 5 }
+ - Input state : 
+	Port: lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_left_bytes : inStream | {2 3 4 5 }
+  - Chain level:
+	State 1
+		store_ln166 : 1
+		l_2 : 1
+		tmp : 2
+		br_ln166 : 3
+		l_3 : 2
+		store_ln166 : 3
+	State 2
+		write_ln170 : 1
+	State 3
+		write_ln170 : 1
+	State 4
+		write_ln170 : 1
+	State 5
+		write_ln170 : 1
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|---------------------|---------|---------|
+| Operation|   Functional Unit   |    FF   |   LUT   |
+|----------|---------------------|---------|---------|
+|    add   |      l_3_fu_79      |    0    |    14   |
+|----------|---------------------|---------|---------|
+|   read   |    grp_read_fu_50   |    0    |    0    |
+|----------|---------------------|---------|---------|
+|   write  |   grp_write_fu_56   |    0    |    0    |
+|----------|---------------------|---------|---------|
+| bitselect|      tmp_fu_71      |    0    |    0    |
+|----------|---------------------|---------|---------|
+|          |   zext_ln169_fu_90  |    0    |    0    |
+|   zext   |  zext_ln169_1_fu_95 |    0    |    0    |
+|          | zext_ln169_2_fu_100 |    0    |    0    |
+|          | zext_ln169_3_fu_105 |    0    |    0    |
+|----------|---------------------|---------|---------|
+|   Total  |                     |    0    |    14   |
+|----------|---------------------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++-----------+--------+
+|           |   FF   |
++-----------+--------+
+| l_reg_110 |    7   |
+|tmp_reg_117|    1   |
++-----------+--------+
+|   Total   |    8   |
++-----------+--------+
+
+* Multiplexer (MUX) list: 
+|-----------------|------|------|------|--------||---------||---------||---------|
+|       Comp      |  Pin | Size |  BW  | S x BW ||  Delay  ||    FF   ||   LUT   |
+|-----------------|------|------|------|--------||---------||---------||---------|
+| grp_write_fu_56 |  p2  |   4  |   8  |   32   ||    0    ||    20   |
+|-----------------|------|------|------|--------||---------||---------||---------|
+|      Total      |      |      |      |   32   ||  1.8266 ||    0    ||    20   |
+|-----------------|------|------|------|--------||---------||---------||---------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+
+|           |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+
+|  Function |    -   |    0   |   14   |
+|   Memory  |    -   |    -   |    -   |
+|Multiplexer|    1   |    0   |   20   |
+|  Register |    -   |    8   |    -   |
++-----------+--------+--------+--------+
+|   Total   |    1   |    8   |   34   |
++-----------+--------+--------+--------+

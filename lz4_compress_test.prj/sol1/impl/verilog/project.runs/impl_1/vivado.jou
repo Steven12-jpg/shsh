@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sun Nov  2 03:17:17 2025
+# Process ID         : 43740
+# Current directory  : D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/verilog/project.runs/impl_1
+# Command line       : vivado.exe -log bd_0_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source bd_0_wrapper.tcl -notrace
+# Log file           : D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/verilog/project.runs/impl_1/bd_0_wrapper.vdi
+# Journal file       : D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/impl/verilog/project.runs/impl_1\vivado.jou
+# Running On         : LAPTOP-DCI5OJ1B
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16890 MB
+# Swap memory        : 24702 MB
+# Total Virtual      : 41593 MB
+# Available Virtual  : 2488 MB
+#-----------------------------------------------------------
+source bd_0_wrapper.tcl -notrace

@@ -1,0 +1,1655 @@
+
+
+================================================================
+== Vitis HLS Report for 'lzCompress_6_4_65536_6_1_4096_64_s'
+================================================================
+* Date:           Sun Nov  2 03:12:42 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        lz4_compress_test.prj
+* Solution:       sol1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  15.00 ns|  13.220 ns|     1.50 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        ?|        ?|         ?|         ?|    ?|    ?|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+-----------+-----------+------+------+------------------------------------------------+
+        |                                                                      |                                                           |  Latency (cycles) |   Latency (absolute)  |   Interval  |                    Pipeline                    |
+        |                               Instance                               |                           Module                          |   min   |   max   |    min    |    max    |  min |  max |                      Type                      |
+        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+-----------+-----------+------+------+------------------------------------------------+
+        |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127       |lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush       |     1026|     1026|  15.390 us|  15.390 us|  1025|  1025|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133  |lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2  |        7|        7|   0.105 us|   0.105 us|     6|     6|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144      |lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress      |        ?|        ?|          ?|          ?|     0|     0|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165    |lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes    |       66|       66|   0.990 us|   0.990 us|    65|    65|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+-----------+-----------+------+------+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     84|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|     854|   3298|    -|
+|Memory           |       96|    -|       0|      0|    -|
+|Multiplexer      |        -|    -|       0|    364|    -|
+|Register         |        -|    -|      83|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |       96|    0|     937|   3746|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       34|    0|      ~0|      7|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------------------------------------------------+-----------------------------------------------------------+---------+----+-----+------+-----+
+    |                               Instance                               |                           Module                          | BRAM_18K| DSP|  FF |  LUT | URAM|
+    +----------------------------------------------------------------------+-----------------------------------------------------------+---------+----+-----+------+-----+
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133  |lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2  |        0|   0|   49|    71|    0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127       |lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush       |        0|   0|   15|    41|    0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144      |lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress      |        0|   0|  775|  3036|    0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165    |lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes    |        0|   0|   15|   150|    0|
+    +----------------------------------------------------------------------+-----------------------------------------------------------+---------+----+-----+------+-----+
+    |Total                                                                 |                                                           |        0|   0|  854|  3298|    0|
+    +----------------------------------------------------------------------+-----------------------------------------------------------+---------+----+-----+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +----------+-----------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |  Memory  |                           Module                          | BRAM_18K| FF| LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +----------+-----------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |dict_U    |lzCompress_6_4_65536_6_1_4096_64_s_dict_RAM_T2P_BRAM_1R1W  |       48|  0|   0|    0|  2048|  432|     1|       884736|
+    |dict_1_U  |lzCompress_6_4_65536_6_1_4096_64_s_dict_RAM_T2P_BRAM_1R1W  |       48|  0|   0|    0|  2048|  432|     1|       884736|
+    +----------+-----------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |Total     |                                                           |       96|  0|   0|    0|  4096|  864|     2|      1769472|
+    +----------+-----------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |sub27_fu_233_p2                   |         +|   0|  0|  39|          32|           8|
+    |ap_block_state12_on_subcall_done  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln63_fu_173_p2               |      icmp|   0|  0|  39|          32|           1|
+    |ap_block_state1                   |        or|   0|  0|   2|           1|           1|
+    |ap_block_state3_on_subcall_done   |        or|   0|  0|   2|           1|           1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0|  84|          67|          12|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-----------------------+----+-----------+-----+-----------+
+    |          Name         | LUT| Input Size| Bits| Total Bits|
+    +-----------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm              |  65|         13|    1|         13|
+    |ap_done                |   9|          2|    1|          2|
+    |compressdStream_blk_n  |   9|          2|    1|          2|
+    |compressdStream_din    |  37|          7|   32|        224|
+    |compressdStream_write  |  20|          4|    1|          4|
+    |dict_1_address0        |  14|          3|   11|         33|
+    |dict_1_address1        |  14|          3|   11|         33|
+    |dict_1_ce0             |  14|          3|    1|          3|
+    |dict_1_ce1             |  14|          3|    1|          3|
+    |dict_1_d0              |  14|          3|  432|       1296|
+    |dict_1_we0             |  14|          3|    1|          3|
+    |dict_1_we1             |   9|          2|    1|          2|
+    |dict_address0          |  14|          3|   11|         33|
+    |dict_address1          |  14|          3|   11|         33|
+    |dict_ce0               |  14|          3|    1|          3|
+    |dict_ce1               |  14|          3|    1|          3|
+    |dict_d0                |  14|          3|  432|       1296|
+    |dict_we0               |  14|          3|    1|          3|
+    |dict_we1               |   9|          2|    1|          2|
+    |inStream_read          |  20|          4|    1|          4|
+    |input_size_c2_blk_n    |   9|          2|    1|          2|
+    |real_start             |   9|          2|    1|          2|
+    +-----------------------+----+-----------+-----+-----------+
+    |Total                  | 364|         76|  955|       2999|
+    +-----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                        Name                                       | FF | LUT| Bits| Const Bits|
+    +-----------------------------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                                          |  12|   0|   12|          0|
+    |ap_done_reg                                                                        |   1|   0|    1|          0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133_ap_start_reg  |   1|   0|    1|          0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127_ap_start_reg       |   1|   0|    1|          0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144_ap_start_reg      |   1|   0|    1|          0|
+    |grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165_ap_start_reg    |   1|   0|    1|          0|
+    |icmp_ln63_reg_374                                                                  |   1|   0|    1|          0|
+    |input_size_read_reg_309                                                            |  32|   0|   32|          0|
+    |start_once_reg                                                                     |   1|   0|    1|          0|
+    |sub27_reg_393                                                                      |  32|   0|   32|          0|
+    +-----------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                              |  83|   0|   83|          0|
+    +-----------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------------------+-----+-----+------------+-----------------------------------------+--------------+
+|            RTL Ports           | Dir | Bits|  Protocol  |              Source Object              |    C Type    |
++--------------------------------+-----+-----+------------+-----------------------------------------+--------------+
+|ap_clk                          |   in|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|ap_rst                          |   in|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|ap_start                        |   in|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|start_full_n                    |   in|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|ap_done                         |  out|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|ap_continue                     |   in|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|ap_idle                         |  out|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|ap_ready                        |  out|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|start_out                       |  out|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|start_write                     |  out|    1|  ap_ctrl_hs|  lzCompress<6, 4, 65536, 6, 1, 4096, 64>|  return value|
+|inStream_dout                   |   in|    8|     ap_fifo|                                 inStream|       pointer|
+|inStream_empty_n                |   in|    1|     ap_fifo|                                 inStream|       pointer|
+|inStream_read                   |  out|    1|     ap_fifo|                                 inStream|       pointer|
+|compressdStream_din             |  out|   32|     ap_fifo|                          compressdStream|       pointer|
+|compressdStream_full_n          |   in|    1|     ap_fifo|                          compressdStream|       pointer|
+|compressdStream_write           |  out|    1|     ap_fifo|                          compressdStream|       pointer|
+|compressdStream_num_data_valid  |   in|    4|     ap_fifo|                          compressdStream|       pointer|
+|compressdStream_fifo_cap        |   in|    4|     ap_fifo|                          compressdStream|       pointer|
+|input_size                      |   in|   32|     ap_none|                               input_size|        scalar|
+|input_size_c2_din               |  out|   32|     ap_fifo|                            input_size_c2|       pointer|
+|input_size_c2_full_n            |   in|    1|     ap_fifo|                            input_size_c2|       pointer|
+|input_size_c2_write             |  out|    1|     ap_fifo|                            input_size_c2|       pointer|
+|input_size_c2_num_data_valid    |   in|    3|     ap_fifo|                            input_size_c2|       pointer|
+|input_size_c2_fifo_cap          |   in|    3|     ap_fifo|                            input_size_c2|       pointer|
++--------------------------------+-----+-----+------------+-----------------------------------------+--------------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 12
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 12 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 3.63>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%input_size_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %input_size"   --->   Operation 13 'read' 'input_size_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%outValue_loc = alloca i64 1"   --->   Operation 14 'alloca' 'outValue_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%outValue_1_loc = alloca i64 1"   --->   Operation 15 'alloca' 'outValue_1_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%outValue_2_loc = alloca i64 1"   --->   Operation 16 'alloca' 'outValue_2_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%outValue_3_loc = alloca i64 1"   --->   Operation 17 'alloca' 'outValue_3_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%outValue_4_loc = alloca i64 1"   --->   Operation 18 'alloca' 'outValue_4_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%arrayidx51_promoted147_loc = alloca i64 1"   --->   Operation 19 'alloca' 'arrayidx51_promoted147_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%arrayidx54_promoted149_loc = alloca i64 1"   --->   Operation 20 'alloca' 'arrayidx54_promoted149_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%arrayidx58_promoted151_loc = alloca i64 1"   --->   Operation 21 'alloca' 'arrayidx58_promoted151_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%arrayidx39_3_promoted153_loc = alloca i64 1"   --->   Operation 22 'alloca' 'arrayidx39_3_promoted153_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%arrayidx48_promoted155_loc = alloca i64 1"   --->   Operation 23 'alloca' 'arrayidx48_promoted155_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %input_size_c2, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] ( I:3.63ns O:3.63ns )   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %input_size_c2, i32 %input_size_read"   --->   Operation 25 'write' 'write_ln0' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i32 %compressdStream, i64 666, i64 10, i64 18446744073709551615"   --->   Operation 26 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %compressdStream, void @empty_0, i32 0, i32 0, void @empty, i32 0, i32 0, void @empty, void @empty, void @empty, i32 0, i32 0, i32 0, i32 0, void @empty, void @empty, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %inStream, void @empty_0, i32 0, i32 0, void @empty, i32 0, i32 0, void @empty, void @empty, void @empty, i32 0, i32 0, i32 0, i32 0, void @empty, void @empty, i32 4294967295, i32 0, i32 0"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (3.25ns)   --->   "%dict = alloca i64 1" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:65]   --->   Operation 29 'alloca' 'dict' <Predicate = true> <Delay = 3.25> <CoreInst = "RAM_T2P_BRAM">   --->   Core 93 'RAM_T2P_BRAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 432> <Depth = 2048> <RAM>
+ST_1 : Operation 30 [1/1] (3.25ns)   --->   "%dict_1 = alloca i64 1" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:65]   --->   Operation 30 'alloca' 'dict_1' <Predicate = true> <Delay = 3.25> <CoreInst = "RAM_T2P_BRAM">   --->   Core 93 'RAM_T2P_BRAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 432> <Depth = 2048> <RAM>
+ST_1 : Operation 31 [1/1] (2.55ns)   --->   "%icmp_ln63 = icmp_eq  i32 %input_size_read, i32 0" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:63]   --->   Operation 31 'icmp' 'icmp_ln63' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%br_ln63 = br i1 %icmp_ln63, void %if.end, void %cleanup.cont" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:63]   --->   Operation 32 'br' 'br_ln63' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%fence_ln74 = fence void @_ssdm_op_Fence, i32 %input_size_c2, i32 4294967295, i8 %inStream, i32 %compressdStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:74]   --->   Operation 33 'fence' 'fence_ln74' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 34 [2/2] (0.00ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_dict_flush, i432 %dict_1, i432 %dict"   --->   Operation 34 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%fence_ln82 = fence void @_ssdm_op_Fence, i32 %input_size_c2, i32 4294967295, i8 %inStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:82]   --->   Operation 35 'fence' 'fence_ln82' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 36 [2/2] (0.00ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_VITIS_LOOP_82_2, i8 %inStream, i8 %arrayidx48_promoted155_loc, i8 %arrayidx39_3_promoted153_loc, i8 %arrayidx58_promoted151_loc, i8 %arrayidx54_promoted149_loc, i8 %arrayidx51_promoted147_loc"   --->   Operation 36 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 3 <SV = 2> <Delay = 4.82>
+ST_3 : Operation 37 [1/2] (3.17ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_dict_flush, i432 %dict_1, i432 %dict"   --->   Operation 37 'call' 'call_ln0' <Predicate = true> <Delay = 3.17> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 38 [1/2] (4.82ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_VITIS_LOOP_82_2, i8 %inStream, i8 %arrayidx48_promoted155_loc, i8 %arrayidx39_3_promoted153_loc, i8 %arrayidx58_promoted151_loc, i8 %arrayidx54_promoted149_loc, i8 %arrayidx51_promoted147_loc"   --->   Operation 38 'call' 'call_ln0' <Predicate = true> <Delay = 4.82> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 6.69>
+ST_4 : Operation 39 [1/1] (0.00ns)   --->   "%fence_ln0 = fence void @_ssdm_op_Fence, i8 %inStream, i32 4294967295, i8 %inStream, i32 %compressdStream"   --->   Operation 39 'fence' 'fence_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 40 [1/1] (0.00ns)   --->   "%arrayidx48_promoted155_loc_load = load i8 %arrayidx48_promoted155_loc"   --->   Operation 40 'load' 'arrayidx48_promoted155_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 41 [1/1] (0.00ns)   --->   "%arrayidx39_3_promoted153_loc_load = load i8 %arrayidx39_3_promoted153_loc"   --->   Operation 41 'load' 'arrayidx39_3_promoted153_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 42 [1/1] (0.00ns)   --->   "%arrayidx58_promoted151_loc_load = load i8 %arrayidx58_promoted151_loc"   --->   Operation 42 'load' 'arrayidx58_promoted151_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 43 [1/1] (0.00ns)   --->   "%arrayidx54_promoted149_loc_load = load i8 %arrayidx54_promoted149_loc"   --->   Operation 43 'load' 'arrayidx54_promoted149_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 44 [1/1] (0.00ns)   --->   "%arrayidx51_promoted147_loc_load = load i8 %arrayidx51_promoted147_loc"   --->   Operation 44 'load' 'arrayidx51_promoted147_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 45 [1/1] (2.55ns)   --->   "%sub27 = add i32 %input_size_read, i32 4294967232"   --->   Operation 45 'add' 'sub27' <Predicate = true> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 46 [1/1] (0.00ns)   --->   "%fence_ln87 = fence void @_ssdm_op_Fence, i32 %input_size_c2, i8 %inStream, i32 4294967295, i8 %inStream, i32 %compressdStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:87]   --->   Operation 46 'fence' 'fence_ln87' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 47 [2/2] (4.14ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_compress, i8 %arrayidx48_promoted155_loc_load, i8 %arrayidx39_3_promoted153_loc_load, i8 %arrayidx58_promoted151_loc_load, i8 %arrayidx54_promoted149_loc_load, i8 %arrayidx51_promoted147_loc_load, i32 %sub27, i32 %compressdStream, i432 %dict_1, i432 %dict, i8 %inStream, i8 %outValue_4_loc, i8 %outValue_3_loc, i8 %outValue_2_loc, i8 %outValue_1_loc, i8 %outValue_loc"   --->   Operation 47 'call' 'call_ln0' <Predicate = true> <Delay = 4.14> <CoreType = "Generic">   --->   Generic Core
+
+State 5 <SV = 4> <Delay = 0.00>
+ST_5 : Operation 48 [1/2] (0.00ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_compress, i8 %arrayidx48_promoted155_loc_load, i8 %arrayidx39_3_promoted153_loc_load, i8 %arrayidx58_promoted151_loc_load, i8 %arrayidx54_promoted149_loc_load, i8 %arrayidx51_promoted147_loc_load, i32 %sub27, i32 %compressdStream, i432 %dict_1, i432 %dict, i8 %inStream, i8 %outValue_4_loc, i8 %outValue_3_loc, i8 %outValue_2_loc, i8 %outValue_1_loc, i8 %outValue_loc"   --->   Operation 48 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 6 <SV = 5> <Delay = 3.54>
+ST_6 : Operation 49 [1/1] (0.00ns)   --->   "%outValue_loc_load = load i8 %outValue_loc"   --->   Operation 49 'load' 'outValue_loc_load' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 50 [1/1] (0.00ns)   --->   "%zext_ln162 = zext i8 %outValue_loc_load" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:162]   --->   Operation 50 'zext' 'zext_ln162' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 51 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln163 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln162" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:163]   --->   Operation 51 'write' 'write_ln163' <Predicate = true> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 7 <SV = 6> <Delay = 3.54>
+ST_7 : Operation 52 [1/1] (0.00ns)   --->   "%outValue_1_loc_load = load i8 %outValue_1_loc"   --->   Operation 52 'load' 'outValue_1_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 53 [1/1] (0.00ns)   --->   "%zext_ln162_1 = zext i8 %outValue_1_loc_load" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:162]   --->   Operation 53 'zext' 'zext_ln162_1' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 54 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln163 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln162_1" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:163]   --->   Operation 54 'write' 'write_ln163' <Predicate = true> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 8 <SV = 7> <Delay = 3.54>
+ST_8 : Operation 55 [1/1] (0.00ns)   --->   "%outValue_2_loc_load = load i8 %outValue_2_loc"   --->   Operation 55 'load' 'outValue_2_loc_load' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 56 [1/1] (0.00ns)   --->   "%zext_ln162_2 = zext i8 %outValue_2_loc_load" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:162]   --->   Operation 56 'zext' 'zext_ln162_2' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 57 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln163 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln162_2" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:163]   --->   Operation 57 'write' 'write_ln163' <Predicate = true> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 9 <SV = 8> <Delay = 3.54>
+ST_9 : Operation 58 [1/1] (0.00ns)   --->   "%outValue_3_loc_load = load i8 %outValue_3_loc"   --->   Operation 58 'load' 'outValue_3_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 59 [1/1] (0.00ns)   --->   "%zext_ln162_3 = zext i8 %outValue_3_loc_load" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:162]   --->   Operation 59 'zext' 'zext_ln162_3' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 60 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln163 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln162_3" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:163]   --->   Operation 60 'write' 'write_ln163' <Predicate = true> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 10 <SV = 9> <Delay = 3.54>
+ST_10 : Operation 61 [1/1] (0.00ns)   --->   "%outValue_4_loc_load = load i8 %outValue_4_loc"   --->   Operation 61 'load' 'outValue_4_loc_load' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 62 [1/1] (0.00ns)   --->   "%zext_ln162_4 = zext i8 %outValue_4_loc_load" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:162]   --->   Operation 62 'zext' 'zext_ln162_4' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 63 [1/1] ( I:3.54ns O:3.54ns )   --->   "%write_ln163 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %compressdStream, i32 %zext_ln162_4" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:163]   --->   Operation 63 'write' 'write_ln163' <Predicate = true> <Delay = 3.54> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.54> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+
+State 11 <SV = 10> <Delay = 0.00>
+ST_11 : Operation 64 [1/1] (0.00ns)   --->   "%fence_ln166 = fence void @_ssdm_op_Fence, i32 %input_size_c2, i8 %inStream, i32 %compressdStream, i32 4294967295, i8 %inStream, i32 %compressdStream" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:166]   --->   Operation 64 'fence' 'fence_ln166' <Predicate = true> <Delay = 0.00>
+ST_11 : Operation 65 [2/2] (0.00ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_left_bytes, i8 %inStream, i32 %compressdStream"   --->   Operation 65 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 12 <SV = 11> <Delay = 3.17>
+ST_12 : Operation 66 [1/1] (0.00ns)   --->   "%specmemcore_ln66 = specmemcore void @_ssdm_op_SpecMemCore, i432 %dict_1, i64 666, i64 30, i64 18446744073709551615" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:66]   --->   Operation 66 'specmemcore' 'specmemcore_ln66' <Predicate = (!icmp_ln63)> <Delay = 0.00>
+ST_12 : Operation 67 [1/1] (0.00ns)   --->   "%specmemcore_ln66 = specmemcore void @_ssdm_op_SpecMemCore, i432 %dict, i64 666, i64 30, i64 18446744073709551615" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:66]   --->   Operation 67 'specmemcore' 'specmemcore_ln66' <Predicate = (!icmp_ln63)> <Delay = 0.00>
+ST_12 : Operation 68 [1/2] (3.17ns)   --->   "%call_ln0 = call void @lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_left_bytes, i8 %inStream, i32 %compressdStream"   --->   Operation 68 'call' 'call_ln0' <Predicate = (!icmp_ln63)> <Delay = 3.17> <CoreType = "Generic">   --->   Generic Core
+ST_12 : Operation 69 [1/1] (0.00ns)   --->   "%br_ln0 = br void %cleanup.cont"   --->   Operation 69 'br' 'br_ln0' <Predicate = (!icmp_ln63)> <Delay = 0.00>
+ST_12 : Operation 70 [1/1] (0.00ns)   --->   "%ret_ln172 = ret" [D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:172]   --->   Operation 70 'ret' 'ret_ln172' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ inStream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ compressdStream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ input_size]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ input_size_c2]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+input_size_read                   (read         ) [ 0011100000000]
+outValue_loc                      (alloca       ) [ 0011111000000]
+outValue_1_loc                    (alloca       ) [ 0011111100000]
+outValue_2_loc                    (alloca       ) [ 0011111110000]
+outValue_3_loc                    (alloca       ) [ 0011111111000]
+outValue_4_loc                    (alloca       ) [ 0011111111100]
+arrayidx51_promoted147_loc        (alloca       ) [ 0011100000000]
+arrayidx54_promoted149_loc        (alloca       ) [ 0011100000000]
+arrayidx58_promoted151_loc        (alloca       ) [ 0011100000000]
+arrayidx39_3_promoted153_loc      (alloca       ) [ 0011100000000]
+arrayidx48_promoted155_loc        (alloca       ) [ 0011100000000]
+specinterface_ln0                 (specinterface) [ 0000000000000]
+write_ln0                         (write        ) [ 0000000000000]
+specmemcore_ln0                   (specmemcore  ) [ 0000000000000]
+specinterface_ln0                 (specinterface) [ 0000000000000]
+specinterface_ln0                 (specinterface) [ 0000000000000]
+dict                              (alloca       ) [ 0011111111111]
+dict_1                            (alloca       ) [ 0011111111111]
+icmp_ln63                         (icmp         ) [ 0111111111111]
+br_ln63                           (br           ) [ 0000000000000]
+fence_ln74                        (fence        ) [ 0000000000000]
+fence_ln82                        (fence        ) [ 0000000000000]
+call_ln0                          (call         ) [ 0000000000000]
+call_ln0                          (call         ) [ 0000000000000]
+fence_ln0                         (fence        ) [ 0000000000000]
+arrayidx48_promoted155_loc_load   (load         ) [ 0000010000000]
+arrayidx39_3_promoted153_loc_load (load         ) [ 0000010000000]
+arrayidx58_promoted151_loc_load   (load         ) [ 0000010000000]
+arrayidx54_promoted149_loc_load   (load         ) [ 0000010000000]
+arrayidx51_promoted147_loc_load   (load         ) [ 0000010000000]
+sub27                             (add          ) [ 0000010000000]
+fence_ln87                        (fence        ) [ 0000000000000]
+call_ln0                          (call         ) [ 0000000000000]
+outValue_loc_load                 (load         ) [ 0000000000000]
+zext_ln162                        (zext         ) [ 0000000000000]
+write_ln163                       (write        ) [ 0000000000000]
+outValue_1_loc_load               (load         ) [ 0000000000000]
+zext_ln162_1                      (zext         ) [ 0000000000000]
+write_ln163                       (write        ) [ 0000000000000]
+outValue_2_loc_load               (load         ) [ 0000000000000]
+zext_ln162_2                      (zext         ) [ 0000000000000]
+write_ln163                       (write        ) [ 0000000000000]
+outValue_3_loc_load               (load         ) [ 0000000000000]
+zext_ln162_3                      (zext         ) [ 0000000000000]
+write_ln163                       (write        ) [ 0000000000000]
+outValue_4_loc_load               (load         ) [ 0000000000000]
+zext_ln162_4                      (zext         ) [ 0000000000000]
+write_ln163                       (write        ) [ 0000000000000]
+fence_ln166                       (fence        ) [ 0000000000000]
+specmemcore_ln66                  (specmemcore  ) [ 0000000000000]
+specmemcore_ln66                  (specmemcore  ) [ 0000000000000]
+call_ln0                          (call         ) [ 0000000000000]
+br_ln0                            (br           ) [ 0000000000000]
+ret_ln172                         (ret          ) [ 0000000000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="inStream">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="inStream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="compressdStream">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="compressdStream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="input_size">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="input_size"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="input_size_c2">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="input_size_c2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1001" name="const_8">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i32"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1001" name="const_10">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1001" name="const_12">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1001" name="const_14">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ap_fifo_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1001" name="const_16">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1001" name="const_18">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1001" name="const_20">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ScalarProp_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Write.ap_fifo.i32P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecMemCore"/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_0"/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Fence"/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_dict_flush"/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_VITIS_LOOP_82_2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_compress"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Write.ap_fifo.volatile.i32P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="lzCompress<6, 4, 65536, 6, 1, 4096, 64>_Pipeline_lz_left_bytes"/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1004" name="outValue_loc_fu_58">
+<pin_list>
+<pin id="59" dir="0" index="0" bw="1" slack="0"/>
+<pin id="60" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="outValue_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="62" class="1004" name="outValue_1_loc_fu_62">
+<pin_list>
+<pin id="63" dir="0" index="0" bw="1" slack="0"/>
+<pin id="64" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="outValue_1_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="66" class="1004" name="outValue_2_loc_fu_66">
+<pin_list>
+<pin id="67" dir="0" index="0" bw="1" slack="0"/>
+<pin id="68" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="outValue_2_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="70" class="1004" name="outValue_3_loc_fu_70">
+<pin_list>
+<pin id="71" dir="0" index="0" bw="1" slack="0"/>
+<pin id="72" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="outValue_3_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="74" class="1004" name="outValue_4_loc_fu_74">
+<pin_list>
+<pin id="75" dir="0" index="0" bw="1" slack="0"/>
+<pin id="76" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="outValue_4_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="78" class="1004" name="arrayidx51_promoted147_loc_fu_78">
+<pin_list>
+<pin id="79" dir="0" index="0" bw="1" slack="0"/>
+<pin id="80" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="arrayidx51_promoted147_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="82" class="1004" name="arrayidx54_promoted149_loc_fu_82">
+<pin_list>
+<pin id="83" dir="0" index="0" bw="1" slack="0"/>
+<pin id="84" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="arrayidx54_promoted149_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="86" class="1004" name="arrayidx58_promoted151_loc_fu_86">
+<pin_list>
+<pin id="87" dir="0" index="0" bw="1" slack="0"/>
+<pin id="88" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="arrayidx58_promoted151_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="90" class="1004" name="arrayidx39_3_promoted153_loc_fu_90">
+<pin_list>
+<pin id="91" dir="0" index="0" bw="1" slack="0"/>
+<pin id="92" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="arrayidx39_3_promoted153_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="94" class="1004" name="arrayidx48_promoted155_loc_fu_94">
+<pin_list>
+<pin id="95" dir="0" index="0" bw="1" slack="0"/>
+<pin id="96" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="arrayidx48_promoted155_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="98" class="1004" name="dict_alloca_fu_98">
+<pin_list>
+<pin id="99" dir="0" index="0" bw="1" slack="0"/>
+<pin id="100" dir="1" index="1" bw="432" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="dict/1 "/>
+</bind>
+</comp>
+
+<comp id="102" class="1004" name="dict_1_alloca_fu_102">
+<pin_list>
+<pin id="103" dir="0" index="0" bw="1" slack="0"/>
+<pin id="104" dir="1" index="1" bw="432" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="dict_1/1 "/>
+</bind>
+</comp>
+
+<comp id="106" class="1004" name="input_size_read_read_fu_106">
+<pin_list>
+<pin id="107" dir="0" index="0" bw="32" slack="0"/>
+<pin id="108" dir="0" index="1" bw="32" slack="0"/>
+<pin id="109" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="input_size_read/1 "/>
+</bind>
+</comp>
+
+<comp id="112" class="1004" name="write_ln0_write_fu_112">
+<pin_list>
+<pin id="113" dir="0" index="0" bw="0" slack="0"/>
+<pin id="114" dir="0" index="1" bw="32" slack="0"/>
+<pin id="115" dir="0" index="2" bw="32" slack="0"/>
+<pin id="116" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="write(1151) " fcode="write"/>
+<opset="write_ln0/1 "/>
+</bind>
+</comp>
+
+<comp id="120" class="1004" name="grp_write_fu_120">
+<pin_list>
+<pin id="121" dir="0" index="0" bw="0" slack="0"/>
+<pin id="122" dir="0" index="1" bw="32" slack="0"/>
+<pin id="123" dir="0" index="2" bw="8" slack="0"/>
+<pin id="124" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="write(1151) " fcode="write"/>
+<opset="write_ln163/6 write_ln163/7 write_ln163/8 write_ln163/9 write_ln163/10 "/>
+</bind>
+</comp>
+
+<comp id="127" class="1004" name="grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127">
+<pin_list>
+<pin id="128" dir="0" index="0" bw="0" slack="0"/>
+<pin id="129" dir="0" index="1" bw="432" slack="2147483647"/>
+<pin id="130" dir="0" index="2" bw="432" slack="2147483647"/>
+<pin id="131" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/2 "/>
+</bind>
+</comp>
+
+<comp id="133" class="1004" name="grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133">
+<pin_list>
+<pin id="134" dir="0" index="0" bw="0" slack="0"/>
+<pin id="135" dir="0" index="1" bw="8" slack="0"/>
+<pin id="136" dir="0" index="2" bw="8" slack="1"/>
+<pin id="137" dir="0" index="3" bw="8" slack="1"/>
+<pin id="138" dir="0" index="4" bw="8" slack="1"/>
+<pin id="139" dir="0" index="5" bw="8" slack="1"/>
+<pin id="140" dir="0" index="6" bw="8" slack="1"/>
+<pin id="141" dir="1" index="7" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/2 "/>
+</bind>
+</comp>
+
+<comp id="144" class="1004" name="grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144">
+<pin_list>
+<pin id="145" dir="0" index="0" bw="0" slack="0"/>
+<pin id="146" dir="0" index="1" bw="8" slack="0"/>
+<pin id="147" dir="0" index="2" bw="8" slack="0"/>
+<pin id="148" dir="0" index="3" bw="8" slack="0"/>
+<pin id="149" dir="0" index="4" bw="8" slack="0"/>
+<pin id="150" dir="0" index="5" bw="8" slack="0"/>
+<pin id="151" dir="0" index="6" bw="32" slack="0"/>
+<pin id="152" dir="0" index="7" bw="32" slack="0"/>
+<pin id="153" dir="0" index="8" bw="432" slack="2147483647"/>
+<pin id="154" dir="0" index="9" bw="432" slack="2147483647"/>
+<pin id="155" dir="0" index="10" bw="8" slack="0"/>
+<pin id="156" dir="0" index="11" bw="8" slack="3"/>
+<pin id="157" dir="0" index="12" bw="8" slack="3"/>
+<pin id="158" dir="0" index="13" bw="8" slack="3"/>
+<pin id="159" dir="0" index="14" bw="8" slack="3"/>
+<pin id="160" dir="0" index="15" bw="8" slack="3"/>
+<pin id="161" dir="1" index="16" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/4 "/>
+</bind>
+</comp>
+
+<comp id="165" class="1004" name="grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165">
+<pin_list>
+<pin id="166" dir="0" index="0" bw="0" slack="0"/>
+<pin id="167" dir="0" index="1" bw="8" slack="0"/>
+<pin id="168" dir="0" index="2" bw="32" slack="0"/>
+<pin id="169" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/11 "/>
+</bind>
+</comp>
+
+<comp id="173" class="1004" name="icmp_ln63_fu_173">
+<pin_list>
+<pin id="174" dir="0" index="0" bw="32" slack="0"/>
+<pin id="175" dir="0" index="1" bw="32" slack="0"/>
+<pin id="176" dir="1" index="2" bw="1" slack="11"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="icmp_ln63/1 "/>
+</bind>
+</comp>
+
+<comp id="179" class="1004" name="fence_ln74_fu_179">
+<pin_list>
+<pin id="180" dir="0" index="0" bw="0" slack="0"/>
+<pin id="181" dir="0" index="1" bw="32" slack="0"/>
+<pin id="182" dir="0" index="2" bw="1" slack="0"/>
+<pin id="183" dir="0" index="3" bw="8" slack="0"/>
+<pin id="184" dir="0" index="4" bw="32" slack="0"/>
+<pin id="185" dir="1" index="5" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln74/2 "/>
+</bind>
+</comp>
+
+<comp id="191" class="1004" name="fence_ln82_fu_191">
+<pin_list>
+<pin id="192" dir="0" index="0" bw="0" slack="0"/>
+<pin id="193" dir="0" index="1" bw="32" slack="0"/>
+<pin id="194" dir="0" index="2" bw="1" slack="0"/>
+<pin id="195" dir="0" index="3" bw="8" slack="0"/>
+<pin id="196" dir="1" index="4" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln82/2 "/>
+</bind>
+</comp>
+
+<comp id="201" class="1004" name="fence_ln0_fu_201">
+<pin_list>
+<pin id="202" dir="0" index="0" bw="0" slack="0"/>
+<pin id="203" dir="0" index="1" bw="8" slack="0"/>
+<pin id="204" dir="0" index="2" bw="1" slack="0"/>
+<pin id="205" dir="0" index="3" bw="8" slack="0"/>
+<pin id="206" dir="0" index="4" bw="32" slack="0"/>
+<pin id="207" dir="1" index="5" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln0/4 "/>
+</bind>
+</comp>
+
+<comp id="213" class="1004" name="arrayidx48_promoted155_loc_load_load_fu_213">
+<pin_list>
+<pin id="214" dir="0" index="0" bw="8" slack="3"/>
+<pin id="215" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="arrayidx48_promoted155_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="217" class="1004" name="arrayidx39_3_promoted153_loc_load_load_fu_217">
+<pin_list>
+<pin id="218" dir="0" index="0" bw="8" slack="3"/>
+<pin id="219" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="arrayidx39_3_promoted153_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="221" class="1004" name="arrayidx58_promoted151_loc_load_load_fu_221">
+<pin_list>
+<pin id="222" dir="0" index="0" bw="8" slack="3"/>
+<pin id="223" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="arrayidx58_promoted151_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="225" class="1004" name="arrayidx54_promoted149_loc_load_load_fu_225">
+<pin_list>
+<pin id="226" dir="0" index="0" bw="8" slack="3"/>
+<pin id="227" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="arrayidx54_promoted149_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="229" class="1004" name="arrayidx51_promoted147_loc_load_load_fu_229">
+<pin_list>
+<pin id="230" dir="0" index="0" bw="8" slack="3"/>
+<pin id="231" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="arrayidx51_promoted147_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="233" class="1004" name="sub27_fu_233">
+<pin_list>
+<pin id="234" dir="0" index="0" bw="32" slack="3"/>
+<pin id="235" dir="0" index="1" bw="7" slack="0"/>
+<pin id="236" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="add(8) " fcode="add"/>
+<opset="sub27/4 "/>
+</bind>
+</comp>
+
+<comp id="239" class="1004" name="fence_ln87_fu_239">
+<pin_list>
+<pin id="240" dir="0" index="0" bw="0" slack="0"/>
+<pin id="241" dir="0" index="1" bw="32" slack="0"/>
+<pin id="242" dir="0" index="2" bw="8" slack="0"/>
+<pin id="243" dir="0" index="3" bw="1" slack="0"/>
+<pin id="244" dir="0" index="4" bw="8" slack="0"/>
+<pin id="245" dir="0" index="5" bw="32" slack="0"/>
+<pin id="246" dir="1" index="6" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln87/4 "/>
+</bind>
+</comp>
+
+<comp id="253" class="1004" name="outValue_loc_load_load_fu_253">
+<pin_list>
+<pin id="254" dir="0" index="0" bw="8" slack="5"/>
+<pin id="255" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="outValue_loc_load/6 "/>
+</bind>
+</comp>
+
+<comp id="256" class="1004" name="zext_ln162_fu_256">
+<pin_list>
+<pin id="257" dir="0" index="0" bw="8" slack="0"/>
+<pin id="258" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln162/6 "/>
+</bind>
+</comp>
+
+<comp id="261" class="1004" name="outValue_1_loc_load_load_fu_261">
+<pin_list>
+<pin id="262" dir="0" index="0" bw="8" slack="6"/>
+<pin id="263" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="outValue_1_loc_load/7 "/>
+</bind>
+</comp>
+
+<comp id="264" class="1004" name="zext_ln162_1_fu_264">
+<pin_list>
+<pin id="265" dir="0" index="0" bw="8" slack="0"/>
+<pin id="266" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln162_1/7 "/>
+</bind>
+</comp>
+
+<comp id="269" class="1004" name="outValue_2_loc_load_load_fu_269">
+<pin_list>
+<pin id="270" dir="0" index="0" bw="8" slack="7"/>
+<pin id="271" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="outValue_2_loc_load/8 "/>
+</bind>
+</comp>
+
+<comp id="272" class="1004" name="zext_ln162_2_fu_272">
+<pin_list>
+<pin id="273" dir="0" index="0" bw="8" slack="0"/>
+<pin id="274" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln162_2/8 "/>
+</bind>
+</comp>
+
+<comp id="277" class="1004" name="outValue_3_loc_load_load_fu_277">
+<pin_list>
+<pin id="278" dir="0" index="0" bw="8" slack="8"/>
+<pin id="279" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="outValue_3_loc_load/9 "/>
+</bind>
+</comp>
+
+<comp id="280" class="1004" name="zext_ln162_3_fu_280">
+<pin_list>
+<pin id="281" dir="0" index="0" bw="8" slack="0"/>
+<pin id="282" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln162_3/9 "/>
+</bind>
+</comp>
+
+<comp id="285" class="1004" name="outValue_4_loc_load_load_fu_285">
+<pin_list>
+<pin id="286" dir="0" index="0" bw="8" slack="9"/>
+<pin id="287" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="outValue_4_loc_load/10 "/>
+</bind>
+</comp>
+
+<comp id="288" class="1004" name="zext_ln162_4_fu_288">
+<pin_list>
+<pin id="289" dir="0" index="0" bw="8" slack="0"/>
+<pin id="290" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln162_4/10 "/>
+</bind>
+</comp>
+
+<comp id="293" class="1004" name="fence_ln166_fu_293">
+<pin_list>
+<pin id="294" dir="0" index="0" bw="0" slack="0"/>
+<pin id="295" dir="0" index="1" bw="32" slack="0"/>
+<pin id="296" dir="0" index="2" bw="8" slack="0"/>
+<pin id="297" dir="0" index="3" bw="32" slack="0"/>
+<pin id="298" dir="0" index="4" bw="1" slack="0"/>
+<pin id="299" dir="0" index="5" bw="8" slack="0"/>
+<pin id="300" dir="0" index="6" bw="32" slack="0"/>
+<pin id="301" dir="1" index="7" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln166/11 "/>
+</bind>
+</comp>
+
+<comp id="309" class="1005" name="input_size_read_reg_309">
+<pin_list>
+<pin id="310" dir="0" index="0" bw="32" slack="3"/>
+<pin id="311" dir="1" index="1" bw="32" slack="3"/>
+</pin_list>
+<bind>
+<opset="input_size_read "/>
+</bind>
+</comp>
+
+<comp id="314" class="1005" name="outValue_loc_reg_314">
+<pin_list>
+<pin id="315" dir="0" index="0" bw="8" slack="3"/>
+<pin id="316" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opset="outValue_loc "/>
+</bind>
+</comp>
+
+<comp id="320" class="1005" name="outValue_1_loc_reg_320">
+<pin_list>
+<pin id="321" dir="0" index="0" bw="8" slack="3"/>
+<pin id="322" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opset="outValue_1_loc "/>
+</bind>
+</comp>
+
+<comp id="326" class="1005" name="outValue_2_loc_reg_326">
+<pin_list>
+<pin id="327" dir="0" index="0" bw="8" slack="3"/>
+<pin id="328" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opset="outValue_2_loc "/>
+</bind>
+</comp>
+
+<comp id="332" class="1005" name="outValue_3_loc_reg_332">
+<pin_list>
+<pin id="333" dir="0" index="0" bw="8" slack="3"/>
+<pin id="334" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opset="outValue_3_loc "/>
+</bind>
+</comp>
+
+<comp id="338" class="1005" name="outValue_4_loc_reg_338">
+<pin_list>
+<pin id="339" dir="0" index="0" bw="8" slack="3"/>
+<pin id="340" dir="1" index="1" bw="8" slack="3"/>
+</pin_list>
+<bind>
+<opset="outValue_4_loc "/>
+</bind>
+</comp>
+
+<comp id="344" class="1005" name="arrayidx51_promoted147_loc_reg_344">
+<pin_list>
+<pin id="345" dir="0" index="0" bw="8" slack="1"/>
+<pin id="346" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="arrayidx51_promoted147_loc "/>
+</bind>
+</comp>
+
+<comp id="350" class="1005" name="arrayidx54_promoted149_loc_reg_350">
+<pin_list>
+<pin id="351" dir="0" index="0" bw="8" slack="1"/>
+<pin id="352" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="arrayidx54_promoted149_loc "/>
+</bind>
+</comp>
+
+<comp id="356" class="1005" name="arrayidx58_promoted151_loc_reg_356">
+<pin_list>
+<pin id="357" dir="0" index="0" bw="8" slack="1"/>
+<pin id="358" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="arrayidx58_promoted151_loc "/>
+</bind>
+</comp>
+
+<comp id="362" class="1005" name="arrayidx39_3_promoted153_loc_reg_362">
+<pin_list>
+<pin id="363" dir="0" index="0" bw="8" slack="1"/>
+<pin id="364" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="arrayidx39_3_promoted153_loc "/>
+</bind>
+</comp>
+
+<comp id="368" class="1005" name="arrayidx48_promoted155_loc_reg_368">
+<pin_list>
+<pin id="369" dir="0" index="0" bw="8" slack="1"/>
+<pin id="370" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="arrayidx48_promoted155_loc "/>
+</bind>
+</comp>
+
+<comp id="374" class="1005" name="icmp_ln63_reg_374">
+<pin_list>
+<pin id="375" dir="0" index="0" bw="1" slack="11"/>
+<pin id="376" dir="1" index="1" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<opset="icmp_ln63 "/>
+</bind>
+</comp>
+
+<comp id="393" class="1005" name="sub27_reg_393">
+<pin_list>
+<pin id="394" dir="0" index="0" bw="32" slack="1"/>
+<pin id="395" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="sub27 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="61"><net_src comp="10" pin="0"/><net_sink comp="58" pin=0"/></net>
+
+<net id="65"><net_src comp="10" pin="0"/><net_sink comp="62" pin=0"/></net>
+
+<net id="69"><net_src comp="10" pin="0"/><net_sink comp="66" pin=0"/></net>
+
+<net id="73"><net_src comp="10" pin="0"/><net_sink comp="70" pin=0"/></net>
+
+<net id="77"><net_src comp="10" pin="0"/><net_sink comp="74" pin=0"/></net>
+
+<net id="81"><net_src comp="10" pin="0"/><net_sink comp="78" pin=0"/></net>
+
+<net id="85"><net_src comp="10" pin="0"/><net_sink comp="82" pin=0"/></net>
+
+<net id="89"><net_src comp="10" pin="0"/><net_sink comp="86" pin=0"/></net>
+
+<net id="93"><net_src comp="10" pin="0"/><net_sink comp="90" pin=0"/></net>
+
+<net id="97"><net_src comp="10" pin="0"/><net_sink comp="94" pin=0"/></net>
+
+<net id="101"><net_src comp="10" pin="0"/><net_sink comp="98" pin=0"/></net>
+
+<net id="105"><net_src comp="10" pin="0"/><net_sink comp="102" pin=0"/></net>
+
+<net id="110"><net_src comp="8" pin="0"/><net_sink comp="106" pin=0"/></net>
+
+<net id="111"><net_src comp="4" pin="0"/><net_sink comp="106" pin=1"/></net>
+
+<net id="117"><net_src comp="28" pin="0"/><net_sink comp="112" pin=0"/></net>
+
+<net id="118"><net_src comp="6" pin="0"/><net_sink comp="112" pin=1"/></net>
+
+<net id="119"><net_src comp="106" pin="2"/><net_sink comp="112" pin=2"/></net>
+
+<net id="125"><net_src comp="52" pin="0"/><net_sink comp="120" pin=0"/></net>
+
+<net id="126"><net_src comp="2" pin="0"/><net_sink comp="120" pin=1"/></net>
+
+<net id="132"><net_src comp="44" pin="0"/><net_sink comp="127" pin=0"/></net>
+
+<net id="142"><net_src comp="46" pin="0"/><net_sink comp="133" pin=0"/></net>
+
+<net id="143"><net_src comp="0" pin="0"/><net_sink comp="133" pin=1"/></net>
+
+<net id="162"><net_src comp="50" pin="0"/><net_sink comp="144" pin=0"/></net>
+
+<net id="163"><net_src comp="2" pin="0"/><net_sink comp="144" pin=7"/></net>
+
+<net id="164"><net_src comp="0" pin="0"/><net_sink comp="144" pin=10"/></net>
+
+<net id="170"><net_src comp="54" pin="0"/><net_sink comp="165" pin=0"/></net>
+
+<net id="171"><net_src comp="0" pin="0"/><net_sink comp="165" pin=1"/></net>
+
+<net id="172"><net_src comp="2" pin="0"/><net_sink comp="165" pin=2"/></net>
+
+<net id="177"><net_src comp="106" pin="2"/><net_sink comp="173" pin=0"/></net>
+
+<net id="178"><net_src comp="16" pin="0"/><net_sink comp="173" pin=1"/></net>
+
+<net id="186"><net_src comp="42" pin="0"/><net_sink comp="179" pin=0"/></net>
+
+<net id="187"><net_src comp="6" pin="0"/><net_sink comp="179" pin=1"/></net>
+
+<net id="188"><net_src comp="26" pin="0"/><net_sink comp="179" pin=2"/></net>
+
+<net id="189"><net_src comp="0" pin="0"/><net_sink comp="179" pin=3"/></net>
+
+<net id="190"><net_src comp="2" pin="0"/><net_sink comp="179" pin=4"/></net>
+
+<net id="197"><net_src comp="42" pin="0"/><net_sink comp="191" pin=0"/></net>
+
+<net id="198"><net_src comp="6" pin="0"/><net_sink comp="191" pin=1"/></net>
+
+<net id="199"><net_src comp="26" pin="0"/><net_sink comp="191" pin=2"/></net>
+
+<net id="200"><net_src comp="0" pin="0"/><net_sink comp="191" pin=3"/></net>
+
+<net id="208"><net_src comp="42" pin="0"/><net_sink comp="201" pin=0"/></net>
+
+<net id="209"><net_src comp="0" pin="0"/><net_sink comp="201" pin=1"/></net>
+
+<net id="210"><net_src comp="26" pin="0"/><net_sink comp="201" pin=2"/></net>
+
+<net id="211"><net_src comp="0" pin="0"/><net_sink comp="201" pin=3"/></net>
+
+<net id="212"><net_src comp="2" pin="0"/><net_sink comp="201" pin=4"/></net>
+
+<net id="216"><net_src comp="213" pin="1"/><net_sink comp="144" pin=1"/></net>
+
+<net id="220"><net_src comp="217" pin="1"/><net_sink comp="144" pin=2"/></net>
+
+<net id="224"><net_src comp="221" pin="1"/><net_sink comp="144" pin=3"/></net>
+
+<net id="228"><net_src comp="225" pin="1"/><net_sink comp="144" pin=4"/></net>
+
+<net id="232"><net_src comp="229" pin="1"/><net_sink comp="144" pin=5"/></net>
+
+<net id="237"><net_src comp="48" pin="0"/><net_sink comp="233" pin=1"/></net>
+
+<net id="238"><net_src comp="233" pin="2"/><net_sink comp="144" pin=6"/></net>
+
+<net id="247"><net_src comp="42" pin="0"/><net_sink comp="239" pin=0"/></net>
+
+<net id="248"><net_src comp="6" pin="0"/><net_sink comp="239" pin=1"/></net>
+
+<net id="249"><net_src comp="0" pin="0"/><net_sink comp="239" pin=2"/></net>
+
+<net id="250"><net_src comp="26" pin="0"/><net_sink comp="239" pin=3"/></net>
+
+<net id="251"><net_src comp="0" pin="0"/><net_sink comp="239" pin=4"/></net>
+
+<net id="252"><net_src comp="2" pin="0"/><net_sink comp="239" pin=5"/></net>
+
+<net id="259"><net_src comp="253" pin="1"/><net_sink comp="256" pin=0"/></net>
+
+<net id="260"><net_src comp="256" pin="1"/><net_sink comp="120" pin=2"/></net>
+
+<net id="267"><net_src comp="261" pin="1"/><net_sink comp="264" pin=0"/></net>
+
+<net id="268"><net_src comp="264" pin="1"/><net_sink comp="120" pin=2"/></net>
+
+<net id="275"><net_src comp="269" pin="1"/><net_sink comp="272" pin=0"/></net>
+
+<net id="276"><net_src comp="272" pin="1"/><net_sink comp="120" pin=2"/></net>
+
+<net id="283"><net_src comp="277" pin="1"/><net_sink comp="280" pin=0"/></net>
+
+<net id="284"><net_src comp="280" pin="1"/><net_sink comp="120" pin=2"/></net>
+
+<net id="291"><net_src comp="285" pin="1"/><net_sink comp="288" pin=0"/></net>
+
+<net id="292"><net_src comp="288" pin="1"/><net_sink comp="120" pin=2"/></net>
+
+<net id="302"><net_src comp="42" pin="0"/><net_sink comp="293" pin=0"/></net>
+
+<net id="303"><net_src comp="6" pin="0"/><net_sink comp="293" pin=1"/></net>
+
+<net id="304"><net_src comp="0" pin="0"/><net_sink comp="293" pin=2"/></net>
+
+<net id="305"><net_src comp="2" pin="0"/><net_sink comp="293" pin=3"/></net>
+
+<net id="306"><net_src comp="26" pin="0"/><net_sink comp="293" pin=4"/></net>
+
+<net id="307"><net_src comp="0" pin="0"/><net_sink comp="293" pin=5"/></net>
+
+<net id="308"><net_src comp="2" pin="0"/><net_sink comp="293" pin=6"/></net>
+
+<net id="312"><net_src comp="106" pin="2"/><net_sink comp="309" pin=0"/></net>
+
+<net id="313"><net_src comp="309" pin="1"/><net_sink comp="233" pin=0"/></net>
+
+<net id="317"><net_src comp="58" pin="1"/><net_sink comp="314" pin=0"/></net>
+
+<net id="318"><net_src comp="314" pin="1"/><net_sink comp="144" pin=15"/></net>
+
+<net id="319"><net_src comp="314" pin="1"/><net_sink comp="253" pin=0"/></net>
+
+<net id="323"><net_src comp="62" pin="1"/><net_sink comp="320" pin=0"/></net>
+
+<net id="324"><net_src comp="320" pin="1"/><net_sink comp="144" pin=14"/></net>
+
+<net id="325"><net_src comp="320" pin="1"/><net_sink comp="261" pin=0"/></net>
+
+<net id="329"><net_src comp="66" pin="1"/><net_sink comp="326" pin=0"/></net>
+
+<net id="330"><net_src comp="326" pin="1"/><net_sink comp="144" pin=13"/></net>
+
+<net id="331"><net_src comp="326" pin="1"/><net_sink comp="269" pin=0"/></net>
+
+<net id="335"><net_src comp="70" pin="1"/><net_sink comp="332" pin=0"/></net>
+
+<net id="336"><net_src comp="332" pin="1"/><net_sink comp="144" pin=12"/></net>
+
+<net id="337"><net_src comp="332" pin="1"/><net_sink comp="277" pin=0"/></net>
+
+<net id="341"><net_src comp="74" pin="1"/><net_sink comp="338" pin=0"/></net>
+
+<net id="342"><net_src comp="338" pin="1"/><net_sink comp="144" pin=11"/></net>
+
+<net id="343"><net_src comp="338" pin="1"/><net_sink comp="285" pin=0"/></net>
+
+<net id="347"><net_src comp="78" pin="1"/><net_sink comp="344" pin=0"/></net>
+
+<net id="348"><net_src comp="344" pin="1"/><net_sink comp="133" pin=6"/></net>
+
+<net id="349"><net_src comp="344" pin="1"/><net_sink comp="229" pin=0"/></net>
+
+<net id="353"><net_src comp="82" pin="1"/><net_sink comp="350" pin=0"/></net>
+
+<net id="354"><net_src comp="350" pin="1"/><net_sink comp="133" pin=5"/></net>
+
+<net id="355"><net_src comp="350" pin="1"/><net_sink comp="225" pin=0"/></net>
+
+<net id="359"><net_src comp="86" pin="1"/><net_sink comp="356" pin=0"/></net>
+
+<net id="360"><net_src comp="356" pin="1"/><net_sink comp="133" pin=4"/></net>
+
+<net id="361"><net_src comp="356" pin="1"/><net_sink comp="221" pin=0"/></net>
+
+<net id="365"><net_src comp="90" pin="1"/><net_sink comp="362" pin=0"/></net>
+
+<net id="366"><net_src comp="362" pin="1"/><net_sink comp="133" pin=3"/></net>
+
+<net id="367"><net_src comp="362" pin="1"/><net_sink comp="217" pin=0"/></net>
+
+<net id="371"><net_src comp="94" pin="1"/><net_sink comp="368" pin=0"/></net>
+
+<net id="372"><net_src comp="368" pin="1"/><net_sink comp="133" pin=2"/></net>
+
+<net id="373"><net_src comp="368" pin="1"/><net_sink comp="213" pin=0"/></net>
+
+<net id="377"><net_src comp="173" pin="2"/><net_sink comp="374" pin=0"/></net>
+
+<net id="396"><net_src comp="233" pin="2"/><net_sink comp="393" pin=0"/></net>
+
+<net id="397"><net_src comp="393" pin="1"/><net_sink comp="144" pin=6"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: inStream | {}
+	Port: compressdStream | {4 5 6 7 8 9 10 11 12 }
+	Port: input_size_c2 | {1 }
+ - Input state : 
+	Port: lzCompress<6, 4, 65536, 6, 1, 4096, 64> : inStream | {2 3 4 5 11 12 }
+	Port: lzCompress<6, 4, 65536, 6, 1, 4096, 64> : input_size | {1 }
+  - Chain level:
+	State 1
+		br_ln63 : 1
+	State 2
+	State 3
+	State 4
+		call_ln0 : 1
+	State 5
+	State 6
+		zext_ln162 : 1
+		write_ln163 : 2
+	State 7
+		zext_ln162_1 : 1
+		write_ln163 : 2
+	State 8
+		zext_ln162_2 : 1
+		write_ln163 : 2
+	State 9
+		zext_ln162_3 : 1
+		write_ln163 : 2
+	State 10
+		zext_ln162_4 : 1
+		write_ln163 : 2
+	State 11
+	State 12
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+| Operation|                            Functional Unit                           |  Delay  |    FF   |   LUT   |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|          |    grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127   |    0    |    13   |    14   |
+|   call   | grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133 |    0    |    46   |    22   |
+|          |   grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144   |  3.176  |   575   |   2867  |
+|          |  grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165  |  1.8266 |    8    |    34   |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|   icmp   |                           icmp_ln63_fu_173                           |    0    |    0    |    39   |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|    add   |                             sub27_fu_233                             |    0    |    0    |    39   |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|   read   |                      input_size_read_read_fu_106                     |    0    |    0    |    0    |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|   write  |                        write_ln0_write_fu_112                        |    0    |    0    |    0    |
+|          |                           grp_write_fu_120                           |    0    |    0    |    0    |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|          |                           fence_ln74_fu_179                          |    0    |    0    |    0    |
+|          |                           fence_ln82_fu_191                          |    0    |    0    |    0    |
+|   fence  |                           fence_ln0_fu_201                           |    0    |    0    |    0    |
+|          |                           fence_ln87_fu_239                          |    0    |    0    |    0    |
+|          |                          fence_ln166_fu_293                          |    0    |    0    |    0    |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|          |                           zext_ln162_fu_256                          |    0    |    0    |    0    |
+|          |                          zext_ln162_1_fu_264                         |    0    |    0    |    0    |
+|   zext   |                          zext_ln162_2_fu_272                         |    0    |    0    |    0    |
+|          |                          zext_ln162_3_fu_280                         |    0    |    0    |    0    |
+|          |                          zext_ln162_4_fu_288                         |    0    |    0    |    0    |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+|   Total  |                                                                      |  5.0026 |   642   |   3015  |
+|----------|----------------------------------------------------------------------|---------|---------|---------|
+
+Memories:
++------+--------+--------+--------+
+|      |  BRAM  |   FF   |   LUT  |
++------+--------+--------+--------+
+| dict |   48   |    0   |    0   |
+|dict_1|   48   |    0   |    0   |
++------+--------+--------+--------+
+| Total|   96   |    0   |    0   |
++------+--------+--------+--------+
+
+* Register list:
++------------------------------------+--------+
+|                                    |   FF   |
++------------------------------------+--------+
+|arrayidx39_3_promoted153_loc_reg_362|    8   |
+| arrayidx48_promoted155_loc_reg_368 |    8   |
+| arrayidx51_promoted147_loc_reg_344 |    8   |
+| arrayidx54_promoted149_loc_reg_350 |    8   |
+| arrayidx58_promoted151_loc_reg_356 |    8   |
+|          icmp_ln63_reg_374         |    1   |
+|       input_size_read_reg_309      |   32   |
+|       outValue_1_loc_reg_320       |    8   |
+|       outValue_2_loc_reg_326       |    8   |
+|       outValue_3_loc_reg_332       |    8   |
+|       outValue_4_loc_reg_338       |    8   |
+|        outValue_loc_reg_314        |    8   |
+|            sub27_reg_393           |   32   |
++------------------------------------+--------+
+|                Total               |   145  |
++------------------------------------+--------+
+
+* Multiplexer (MUX) list: 
+|------------------------------------------------------------------|------|------|------|--------||---------||---------||---------|
+|                               Comp                               |  Pin | Size |  BW  | S x BW ||  Delay  ||    FF   ||   LUT   |
+|------------------------------------------------------------------|------|------|------|--------||---------||---------||---------|
+|                         grp_write_fu_120                         |  p2  |   5  |   8  |   40   ||    0    ||    25   |
+| grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144 |  p6  |   2  |  32  |   64   ||    0    ||    9    |
+|------------------------------------------------------------------|------|------|------|--------||---------||---------||---------|
+|                               Total                              |      |      |      |   104  ||  3.5339 ||    0    ||    34   |
+|------------------------------------------------------------------|------|------|------|--------||---------||---------||---------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+
+|           |  BRAM  |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+--------+
+|  Function |    -   |    5   |   642  |  3015  |
+|   Memory  |   96   |    -   |    0   |    0   |
+|Multiplexer|    -   |    3   |    0   |   34   |
+|  Register |    -   |    -   |   145  |    -   |
++-----------+--------+--------+--------+--------+
+|   Total   |   96   |    8   |   787  |  3049  |
++-----------+--------+--------+--------+--------+

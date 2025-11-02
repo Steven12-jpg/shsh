@@ -1,0 +1,283 @@
+<profile>
+<RunData>
+  <RUN_TYPE>synth</RUN_TYPE>
+  <VIVADO_VERSION>v.2024.2</VIVADO_VERSION>
+  <ROOT_MODULE_CELL>bd_0_i/hls_inst</ROOT_MODULE_CELL>
+</RunData>
+<TimingReport>
+  <TargetClockPeriod>15.000</TargetClockPeriod>
+  <AchievedClockPeriod>8.491</AchievedClockPeriod>
+  <CLOCK_NAME>ap_clk</CLOCK_NAME>
+  <CP_FINAL>8.491</CP_FINAL>
+  <CP_ROUTE>NA</CP_ROUTE>
+  <CP_SYNTH>8.491</CP_SYNTH>
+  <CP_TARGET>15.000</CP_TARGET>
+  <SLACK_FINAL>6.509</SLACK_FINAL>
+  <SLACK_ROUTE></SLACK_ROUTE>
+  <SLACK_SYNTH>6.509</SLACK_SYNTH>
+  <TIMING_MET>TRUE</TIMING_MET>
+  <TNS_FINAL>0.000</TNS_FINAL>
+  <TNS_ROUTE>NA</TNS_ROUTE>
+  <TNS_SYNTH>0.000</TNS_SYNTH>
+  <WNS_FINAL>6.509</WNS_FINAL>
+  <WNS_ROUTE>NA</WNS_ROUTE>
+  <WNS_SYNTH>6.509</WNS_SYNTH>
+</TimingReport>
+<AreaReport>
+  <Resources>
+    <BRAM>106</BRAM>
+    <CLB>0</CLB>
+    <DSP>0</DSP>
+    <FF>2320</FF>
+    <LATCH>0</LATCH>
+    <LUT>3502</LUT>
+    <SRL>129</SRL>
+    <URAM>0</URAM>
+  </Resources>
+  <AvailableResources>
+    <BRAM>280</BRAM>
+    <CLB>0</CLB>
+    <DSP>220</DSP>
+    <FF>106400</FF>
+    <LUT>53200</LUT>
+    <URAM>0</URAM>
+  </AvailableResources>
+</AreaReport>
+<RtlModules>
+  <RtlModule CELL="inst" DEPTH="0" FILE_NAME="bd_0_hls_inst_0.v" ORIG_REF_NAME="lz4CompressEngineRun" TOP_CELL="bd_0_i/hls_inst/inst">
+    <SubModules count="13">bestMatchStream_U boosterStream_U compressdStream_U input_size_c1_U input_size_c2_U input_size_c_U lz4Compress_4096_1_U0 lzBestMatchFilter_6_65536_U0 lzBooster_255_16384_64_U0 lzCompress_6_4_65536_6_1_4096_64_U0 start_for_lz4Compress_4096_1_U0_U start_for_lzBestMatchFilter_6_65536_U0_U start_for_lzBooster_255_16384_64_U0_U</SubModules>
+    <Resources BRAM="106" FF="2320" LUT="3502" LogicLUT="3373" RAMB36="53" SRL="129"/>
+  </RtlModule>
+  <RtlModule CELL="inst/bestMatchStream_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d8_S">
+    <Resources FF="9" LUT="36" LogicLUT="9" SRL="27"/>
+    <LocalResources FF="9" LUT="9" LogicLUT="9"/>
+  </RtlModule>
+  <RtlModule CELL="inst/boosterStream_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d8_S">
+    <Resources FF="9" LUT="40" LogicLUT="8" SRL="32"/>
+    <LocalResources FF="9" LUT="8" LogicLUT="8"/>
+  </RtlModule>
+  <RtlModule CELL="inst/compressdStream_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d8_S">
+    <Resources FF="9" LUT="43" LogicLUT="16" SRL="27"/>
+    <LocalResources FF="9" LUT="13" LogicLUT="13"/>
+  </RtlModule>
+  <RtlModule CELL="inst/input_size_c1_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d2_S_x">
+    <Resources FF="70" LUT="35" LogicLUT="35"/>
+    <LocalResources FF="6" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/input_size_c2_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d2_S_x">
+    <Resources FF="70" LUT="40" LogicLUT="40"/>
+    <LocalResources FF="6" LUT="1" LogicLUT="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/input_size_c_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d2_S_x">
+    <Resources FF="70" LUT="51" LogicLUT="51"/>
+    <LocalResources FF="6" LUT="25" LogicLUT="25"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s">
+    <SubModules count="6">input_size_c_U lenOffset_Stream_U lit_outStream_U lz4CompressPart1_4096_1_U0 lz4CompressPart2_U0 start_for_lz4CompressPart2_U0_U</SubModules>
+    <Resources BRAM="2" FF="629" LUT="664" LogicLUT="622" RAMB36="1" SRL="42"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/input_size_c_U" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w32_d2_S">
+    <Resources FF="70" LUT="3" LogicLUT="3"/>
+    <LocalResources FF="6" LUT="3" LogicLUT="3"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lenOffset_Stream_U" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w64_d32_S">
+    <Resources FF="13" LUT="57" LogicLUT="15" SRL="42"/>
+    <LocalResources FF="13" LUT="15" LogicLUT="15"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lit_outStream_U" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_fifo_w8_d4096_A">
+    <Resources BRAM="2" FF="53" LUT="43" LogicLUT="43" RAMB36="1"/>
+    <LocalResources FF="53" LUT="41" LogicLUT="41"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lz4CompressPart1_4096_1_U0" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lz4CompressPart1_4096_1_s">
+    <SubModules count="1">grp_lz4CompressPart1_4096_1_Pipeline_lz4_divide_fu_138</SubModules>
+    <Resources FF="258" LUT="196" LogicLUT="196"/>
+    <LocalResources FF="105" LUT="37" LogicLUT="37"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lz4CompressPart1_4096_1_U0/grp_lz4CompressPart1_4096_1_Pipeline_lz4_divide_fu_138" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lz4CompressPart1_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lz4CompressPart1_4096_1_Pipeline_lz4_divide">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="153" LUT="159" LogicLUT="159"/>
+    <LocalResources FF="151" LUT="113" LogicLUT="113"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lz4CompressPart1_4096_1_U0/grp_lz4CompressPart1_4096_1_Pipeline_lz4_divide_fu_138/flow_control_loop_pipe_sequential_init_U" DEPTH="4" FILE_NAME="lz4CompressEngineRun_lz4CompressPart1_4096_1_Pipeline_lz4_divide.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="46" LogicLUT="46"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lz4CompressPart2_U0" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lz4CompressPart2">
+    <SubModules count="1">grp_lz4CompressPart2_Pipeline_lz4_compress_fu_91</SubModules>
+    <Resources FF="231" LUT="358" LogicLUT="358"/>
+    <LocalResources FF="38" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lz4CompressPart2_U0/grp_lz4CompressPart2_Pipeline_lz4_compress_fu_91" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lz4CompressPart2.v" ORIG_REF_NAME="lz4CompressEngineRun_lz4CompressPart2_Pipeline_lz4_compress">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="193" LUT="353" LogicLUT="353"/>
+    <LocalResources FF="191" LUT="334" LogicLUT="334"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/lz4CompressPart2_U0/grp_lz4CompressPart2_Pipeline_lz4_compress_fu_91/flow_control_loop_pipe_sequential_init_U" DEPTH="4" FILE_NAME="lz4CompressEngineRun_lz4CompressPart2_Pipeline_lz4_compress.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="19" LogicLUT="19"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lz4Compress_4096_1_U0/start_for_lz4CompressPart2_U0_U" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lz4Compress_4096_1_s.v" ORIG_REF_NAME="lz4CompressEngineRun_start_for_lz4CompressPart2_U0">
+    <Resources FF="4" LUT="7" LogicLUT="7"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBestMatchFilter_6_65536_U0" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_lzBestMatchFilter_6_65536_s">
+    <SubModules count="1">grp_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter_fu_135</SubModules>
+    <Resources FF="378" LUT="350" LogicLUT="350"/>
+    <LocalResources FF="178" LUT="10" LogicLUT="10"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBestMatchFilter_6_65536_U0/grp_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter_fu_135" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzBestMatchFilter_6_65536_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="200" LUT="340" LogicLUT="340"/>
+    <LocalResources FF="197" LUT="105" LogicLUT="105"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBestMatchFilter_6_65536_U0/grp_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter_fu_135/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="3" LUT="235" LogicLUT="235"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBooster_255_16384_64_U0" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_lzBooster_255_16384_64_s">
+    <SubModules count="1">grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106</SubModules>
+    <Resources BRAM="8" FF="319" LUT="275" LogicLUT="275" RAMB36="4"/>
+    <LocalResources FF="47" LUT="40" LogicLUT="40"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzBooster_255_16384_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster">
+    <SubModules count="2">flow_control_loop_pipe_sequential_init_U local_mem_U</SubModules>
+    <Resources BRAM="8" FF="272" LUT="235" LogicLUT="235" RAMB36="4"/>
+    <LocalResources FF="270" LUT="87" LogicLUT="87"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="68" LogicLUT="68"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzBooster_255_16384_64_U0/grp_lzBooster_255_16384_64_Pipeline_lz_booster_fu_106/local_mem_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster.v" ORIG_REF_NAME="lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster_local_mem_RAM_AUTO_1R1W">
+    <Resources BRAM="8" LUT="80" LogicLUT="80" RAMB36="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s">
+    <SubModules count="6">dict_1_U dict_U grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133 grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127 grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144 grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165</SubModules>
+    <Resources BRAM="96" FF="745" LUT="1956" LogicLUT="1955" RAMB36="48" SRL="1"/>
+    <LocalResources FF="86" LUT="50" LogicLUT="50"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_1_U" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s_dict_RAM_T2P_BRAM_1R1W">
+    <Resources BRAM="48" LUT="122" LogicLUT="122" RAMB36="24"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/dict_U" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s_dict_RAM_T2P_BRAM_1R1W">
+    <Resources BRAM="48" LUT="360" LogicLUT="360" RAMB36="24"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="49" LUT="28" LogicLUT="28"/>
+    <LocalResources FF="47" LUT="20" LogicLUT="20"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2_fu_133/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="8" LogicLUT="8"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="14" LUT="100" LogicLUT="100"/>
+    <LocalResources FF="12"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush_fu_127/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="100" LogicLUT="100"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="582" LUT="1267" LogicLUT="1266" SRL="1"/>
+    <LocalResources FF="580" LUT="1160" LogicLUT="1159" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="107" LogicLUT="107"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165" DEPTH="2" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" ORIG_REF_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="14" LUT="31" LogicLUT="31"/>
+    <LocalResources FF="12" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes_fu_165/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes.v" ORIG_REF_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="20" LogicLUT="20"/>
+  </RtlModule>
+  <RtlModule CELL="inst/start_for_lz4Compress_4096_1_U0_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_start_for_lz4Compress_4096_1_U0">
+    <Resources FF="4" LUT="4" LogicLUT="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/start_for_lzBestMatchFilter_6_65536_U0_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_start_for_lzBestMatchFilter_6_65536_U0">
+    <Resources FF="4" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/start_for_lzBooster_255_16384_64_U0_U" DEPTH="1" FILE_NAME="lz4CompressEngineRun.v" ORIG_REF_NAME="lz4CompressEngineRun_start_for_lzBooster_255_16384_64_U0">
+    <Resources FF="4" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+</RtlModules>
+<TimingPaths>
+  <TPATH DATAPATH_DELAY="7.883" DATAPATH_LOGIC_DELAY="2.570" DATAPATH_NET_DELAY="5.313" ENDPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[0]/R" LOGIC_LEVELS="10" MAX_FANOUT="17" SLACK="6.509" STARTPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]/C">
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="778"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[4]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[8]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[15]_i_8" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860_reg[2]_i_47" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_21" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_9" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_7" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[0]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="777"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="7.883" DATAPATH_LOGIC_DELAY="2.570" DATAPATH_NET_DELAY="5.313" ENDPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[10]/R" LOGIC_LEVELS="10" MAX_FANOUT="17" SLACK="6.509" STARTPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]/C">
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="778"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[4]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[8]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[15]_i_8" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860_reg[2]_i_47" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_21" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_9" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_7" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[10]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="777"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="7.883" DATAPATH_LOGIC_DELAY="2.570" DATAPATH_NET_DELAY="5.313" ENDPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[11]/R" LOGIC_LEVELS="10" MAX_FANOUT="17" SLACK="6.509" STARTPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]/C">
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="778"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[4]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[8]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[15]_i_8" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860_reg[2]_i_47" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_21" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_9" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_7" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[11]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="777"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="7.883" DATAPATH_LOGIC_DELAY="2.570" DATAPATH_NET_DELAY="5.313" ENDPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]/R" LOGIC_LEVELS="10" MAX_FANOUT="17" SLACK="6.509" STARTPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]/C">
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="778"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[4]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[8]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[15]_i_8" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860_reg[2]_i_47" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_21" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_9" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_7" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="777"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="7.883" DATAPATH_LOGIC_DELAY="2.570" DATAPATH_NET_DELAY="5.313" ENDPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[13]/R" LOGIC_LEVELS="10" MAX_FANOUT="17" SLACK="6.509" STARTPOINT_PIN="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]/C">
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/sub_ln139_1_reg_2736_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="778"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[4]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[8]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[12]_i_2" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[15]_i_8" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860_reg[2]_i_47" PRIMITIVE_TYPE="CARRY.others.CARRY4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_21" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_9" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/match_length_4_reg_2860[2]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_7" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899[15]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/lzCompress_6_4_65536_6_1_4096_64_U0/grp_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress_fu_144/select_ln147_4_reg_2899_reg[13]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" LINE_NUMBER="777"/>
+  </TPATH>
+</TimingPaths>
+<VivadoReportFiles>
+  <ReportFile TYPE="design_analysis" PATH="verilog/report/lz4CompressEngineRun_design_analysis_synth.rpt"/>
+  <ReportFile TYPE="failfast" PATH="verilog/report/lz4CompressEngineRun_failfast_synth.rpt"/>
+  <ReportFile TYPE="power" PATH="verilog/report/lz4CompressEngineRun_power_synth.rpt"/>
+  <ReportFile TYPE="timing" PATH="verilog/report/lz4CompressEngineRun_timing_synth.rpt"/>
+  <ReportFile TYPE="timing_paths" PATH="verilog/report/lz4CompressEngineRun_timing_paths_synth.rpt"/>
+  <ReportFile TYPE="utilization" PATH="verilog/report/lz4CompressEngineRun_utilization_synth.rpt"/>
+  <ReportFile TYPE="utilization_hierarchical" PATH="verilog/report/lz4CompressEngineRun_utilization_hierarchical_synth.rpt"/>
+</VivadoReportFiles>
+</profile>

@@ -1,0 +1,23 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "lz4CompressEngineRun",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "lz4CompressEngineRun"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "D:/package/data_compression/L1/tests/lz4_compress/run_hls.tcl",
+    "sourceLine": 54,
+    "success": true
+  }
+]

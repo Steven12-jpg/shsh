@@ -1,0 +1,157 @@
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_lz4CompressEngineRun_top glbl -Oenable_linking_all_libraries -prj lz4CompressEngineRun.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_24 -L floating_point_v7_1_19 --lib ieee_proposed=./ieee_proposed -s lz4CompressEngineRun 
+Multi-threading is on. Using 18 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_autofifo_inStream.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_autofifo_inStream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_autofifo_lz4Out.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_autofifo_lz4Out
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_autofifo_lz4OutSize.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_autofifo_lz4OutSize
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_autofifo_lz4Out_eos.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_autofifo_lz4Out_eos
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_deadlock_detection_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detect_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_deadlock_detector.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/AESL_deadlock_report_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_report_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_lz4CompressEngineRun_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_fifo_w32_d2_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w32_d2_S
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w32_d2_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_fifo_w32_d2_S_x.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w32_d2_S_x
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w32_d2_S_x_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_fifo_w32_d8_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w32_d8_S
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w32_d8_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_fifo_w64_d32_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w64_d32_S
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w64_d32_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_fifo_w8_d4096_A.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w8_d4096_A
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_fifo_w8_d4096_A_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lz4CompressPart1_4096_1_Pipeline_lz4_divide.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lz4CompressPart1_4096_1_Pipeline_lz4_divide
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lz4CompressPart1_4096_1_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lz4CompressPart1_4096_1_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lz4CompressPart2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lz4CompressPart2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lz4CompressPart2_Pipeline_lz4_compress.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lz4CompressPart2_Pipeline_lz4_compress
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lz4Compress_4096_1_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lz4Compress_4096_1_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzBestMatchFilter_6_65536_Pipeline_lz_bestMatchFilter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzBestMatchFilter_6_65536_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzBestMatchFilter_6_65536_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster_local_mem_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzBooster_255_16384_64_Pipeline_lz_booster_local_mem_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzBooster_255_16384_64_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzBooster_255_16384_64_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_dict_flush
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_compress
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_lz_left_bytes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_Pipeline_VITIS_LOOP_82_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s_dict_RAM_T2P_BRAM_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_lzCompress_6_4_65536_6_1_4096_64_s_dict_RAM_T2P_BRAM_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_sparsemux_13_3_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_sparsemux_13_3_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_start_for_lz4CompressPart2_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lz4CompressPart2_U0
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lz4CompressPart2_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_start_for_lz4Compress_4096_1_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lz4Compress_4096_1_U0
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lz4Compress_4096_1_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_start_for_lzBestMatchFilter_6_65536_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lzBestMatchFilter_6_65536_U0
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lzBestMatchFilter_6_65536_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/lz4CompressEngineRun_start_for_lzBooster_255_16384_64_U0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lzBooster_255_16384_64_U0
+INFO: [VRFC 10-311] analyzing module lz4CompressEngineRun_start_for_lzBooster_255_16384_64_U0_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/package/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzCompress_...
+Compiling module xil_defaultlib.lz4CompressEngineRun_flow_contro...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzCompress_...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzCompress_...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzCompress_...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzCompress_...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzCompress_...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzBestMatch...
+Compiling module xil_defaultlib.lz4CompressEngineRun_sparsemux_1...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzBestMatch...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzBooster_2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzBooster_2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lzBooster_2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lz4Compress...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lz4Compress...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lz4Compress...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lz4Compress...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w8_d40...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w8_d40...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w64_d3...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w64_d3...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w32_d2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w32_d2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_lz4Compress...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w32_d8...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w32_d8...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w32_d2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_fifo_w32_d2...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun_start_for_l...
+Compiling module xil_defaultlib.lz4CompressEngineRun
+Compiling module xil_defaultlib.AESL_autofifo_inStream
+Compiling module xil_defaultlib.AESL_autofifo_lz4Out
+Compiling module xil_defaultlib.AESL_autofifo_lz4Out_eos
+Compiling module xil_defaultlib.AESL_autofifo_lz4OutSize
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_report_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detector_2
+Compiling module xil_defaultlib.df_fifo_intf_default
+Compiling module xil_defaultlib.df_process_intf_default
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=10)
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=5)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=4)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_lz4CompressEngineRun_top
+Compiling module work.glbl
+Built simulation snapshot lz4CompressEngineRun

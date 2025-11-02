@@ -1,0 +1,24 @@
+
+
+Implementation tool: Xilinx Vivado v.2024.2
+Project:             lz4_compress_test.prj
+Solution:            sol1
+Device target:       xc7z020-clg484-1
+Report date:         Sun Nov 02 03:18:23 +0800 2025
+
+#=== Post-Implementation Resource usage ===
+SLICE:         1249
+LUT:           3366
+FF:            2320
+DSP:              0
+BRAM:           106
+URAM:             0
+LATCH:            0
+SRL:             89
+CLB:              0
+
+#=== Final timing ===
+CP required:                     15.000
+CP achieved post-synthesis:      8.491
+CP achieved post-implementation: 10.270
+Timing met

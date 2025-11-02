@@ -1,0 +1,9 @@
+In file included from lz4_compress_test.cpp:27:
+In file included from D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw\lz4_compress.hpp:31:
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:213:9: warning: 'Resource pragma' is deprecated, use 'bind_op/bind_storage pragma' instead [-Wignored-hls-pragmas]
+#pragma HLS RESOURCE variable = dict core = XPM_MEMORY uram
+        ^
+D:/package/data_compression/L1/tests/lz4_compress/../../../L1/include/hw/lz_compress.hpp:213:60: warning: 'xpm_memory' in '#pragma HLS Resource' is deprecated, use 'Bind_Storage Pragma' instead [-Wignored-hls-pragmas]
+#pragma HLS RESOURCE variable = dict core = XPM_MEMORY uram
+                                                           ^
+2 warnings generated.
